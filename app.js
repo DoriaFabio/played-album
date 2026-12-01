@@ -1,5 +1,7 @@
 const FIMG={};Object.entries(FLAGS).forEach(([k,v])=>{const i=new Image();i.onload=()=>charts.cNaz&&charts.cNaz.draw();i.src=v;FIMG[k]=i});
 DATA.forEach((d,i)=>d.i=i);
+const slug=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const BYK={};DATA.forEach(d=>{let k=slug(d.a+' '+d.t)||'album';while(BYK[k])k+='-2';d.k=k;BYK[k]=d});
 const COV=typeof COVERS!=='undefined'?COVERS:{};
 const $=id=>document.getElementById(id);
 const dec=y=>Math.floor(y/10)*10;
@@ -31,7 +33,7 @@ function card(x){
   const rate=x.v!=null?`<span class="rate">★ ${x.v.toFixed(1).replace(/\.0$/,'')}</span>`:`<span class="rate none">n.d.</span>`;
   const src=COV[x.a+'|'+x.t];
   const art=src?`<img class="art" src="${esc(src)}" alt="Copertina di ${esc(x.t)}" loading="lazy" decoding="async" onerror="this.parentNode.classList.remove('has-art');this.remove()">`:'';
-  return `<article class="card" style="--h:${hue(x.g)}"><div class="cover${src?' has-art':''}">${art}${rate}<div class="yr">${x.y}</div><span class="tag">${esc(x.g)}</span></div>
+  return `<article class="card" style="--h:${hue(x.g)}" data-k="${x.k}" tabindex="0" role="button" aria-label="${esc(x.t)} di ${esc(x.a)}"><div class="cover${src?' has-art':''}">${art}${rate}<div class="yr">${x.y}</div><span class="tag">${esc(x.g)}</span></div>
   <div class="info"><h4>${esc(x.t)}</h4><p>${esc(x.a)}</p><div class="meta"><span class="fl" title="${esc(x.n)}"><img src="${FLAGS[x.n]}" alt="${esc(x.n)}" loading="lazy"></span><span>${x.y}</span></div></div></article>`;
 }
 function renderGrid(){
@@ -100,3 +102,74 @@ function update(){
 $('rs').onclick=()=>{$('q').value='';$('fg').value=$('fn').value=$('fd').value='';$('fv').checked=false;$('so').value='yd';update()};
 $('more').onclick=()=>{shown+=PAGE;renderGrid()};
 update();
+
+// dettaglio album
+const dlg=$('dlg');
+const fmtV=v=>v.toFixed(1).replace(/\.0$/,'');
+const avgV=arr=>{const r=arr.filter(x=>x.v!=null);return r.length?r.reduce((s,x)=>s+x.v,0)/r.length:null};
+function coverHTML(x,cls){
+  const src=COV[x.a+'|'+x.t];
+  return `<div class="cover ${cls}${src?' has-art':''}" style="--h:${hue(x.g)}">${src?`<img class="art" src="${esc(src)}" alt="Copertina di ${esc(x.t)}" onerror="this.parentNode.classList.remove('has-art');this.remove()">`:''}<div class="yr">${x.y}</div></div>`;
+}
+function showAlbum(x){
+  const rated=DATA.filter(d=>d.v!=null);
+  const rank=x.v!=null?rated.filter(d=>d.v>x.v).length+1:null;
+  const others=DATA.filter(d=>d.a===x.a&&d!==x).sort((a,b)=>a.y-b.y);
+  const gAvg=avgV(DATA.filter(d=>d.g===x.g&&d!==x)), aAvg=avgV(others);
+  const q=encodeURIComponent(x.a+' '+x.t.replace(/\.+$/,''));
+  const cmp=(label,avg)=>avg==null||x.v==null?'':`<li><span>${label}</span><b>${fmtV(avg)}</b><em class="${x.v>=avg?'up':'down'}">${x.v>=avg?'+':'−'}${Math.abs(x.v-avg).toFixed(1)}</em></li>`;
+  $('dBody').innerHTML=`
+  <div class="d-main">
+    ${coverHTML(x,'d-cover')}
+    <div class="d-info">
+      <span class="tag" style="--h:${hue(x.g)}">${esc(x.g)}</span>
+      <h2 id="dTitle">${esc(x.t)}</h2>
+      <button class="d-artist" data-artist="${esc(x.a)}" title="Mostra tutti gli album di ${esc(x.a)}">${esc(x.a)}</button>
+      <div class="d-meta">
+        <span>${x.y}</span><span>Anni ${dec(x.y)}</span>
+        <span class="fl"><img src="${FLAGS[x.n]}" alt="">${esc(x.n)}</span>
+      </div>
+      <div class="d-score">
+        ${x.v!=null?`<b>★ ${fmtV(x.v)}</b><small>${rank}° su ${rated.length} album votati</small>`:`<b class="none">Da votare</b><small>Non hai ancora dato un voto</small>`}
+      </div>
+      <ul class="d-cmp">${cmp('Media del genere',gAvg)}${cmp('Media degli altri album di '+esc(x.a),aAvg)}
+        <li><span>Ordine di ascolto</span><b>${x.i+1}° di ${DATA.length}</b></li></ul>
+      <div class="d-links">
+        <a href="https://open.spotify.com/search/${q}" target="_blank" rel="noopener">Spotify</a>
+        <a href="https://music.youtube.com/search?q=${q}" target="_blank" rel="noopener">YouTube Music</a>
+        <a href="https://music.apple.com/it/search?term=${q}" target="_blank" rel="noopener">Apple Music</a>
+        <a href="https://it.wikipedia.org/w/index.php?search=${q}" target="_blank" rel="noopener">Wikipedia</a>
+      </div>
+    </div>
+  </div>
+  ${others.length?`<h3 class="d-h3">Altri album di ${esc(x.a)} <span>· ${others.length}</span></h3>
+  <div class="d-others">${others.map(o=>`<a href="#album-${o.k}" class="d-other">${coverHTML(o,'mini')}<span><b>${esc(o.t)}</b><small>${o.y} · ${o.v!=null?'★ '+fmtV(o.v):'da votare'}</small></span></a>`).join('')}</div>`:''}`;
+  const pos=cur.indexOf(x);
+  $('dPrev').disabled=pos<=0;$('dNext').disabled=pos<0||pos>=cur.length-1;
+  dlg.dataset.k=x.k;
+  if(!dlg.open)dlg.showModal();
+  dlg.scrollTop=0;
+}
+function step(n){const i=cur.findIndex(d=>d.k===dlg.dataset.k);if(i>=0&&cur[i+n])location.replace('#album-'+cur[i+n].k)}
+function onHash(){
+  const m=location.hash.match(/^#album-(.+)$/), x=m&&BYK[decodeURIComponent(m[1])];
+  if(x)showAlbum(x);else if(dlg.open)dlg.close();
+}
+const openCard=e=>{const c=e.target.closest('.card');if(c)location.hash='album-'+c.dataset.k};
+$('grid').addEventListener('click',openCard);
+$('grid').addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.closest('.card')){e.preventDefault();openCard(e)}});
+$('dClose').onclick=()=>dlg.close();
+$('dPrev').onclick=()=>step(-1);$('dNext').onclick=()=>step(1);
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+dlg.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1)});
+dlg.addEventListener('close',()=>{
+  if(location.hash.startsWith('#album-'))history.replaceState(null,'',location.pathname+location.search);
+  const c=document.querySelector(`.card[data-k="${dlg.dataset.k}"]`);if(c)c.focus({preventScroll:true});
+});
+$('dBody').addEventListener('click',e=>{
+  const b=e.target.closest('.d-artist');if(!b)return;
+  $('q').value=b.dataset.artist;$('fg').value=$('fn').value=$('fd').value='';$('fv').checked=false;
+  dlg.close();update();$('count').scrollIntoView({behavior:'smooth'});
+});
+window.addEventListener('hashchange',onHash);
+onHash();

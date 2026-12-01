@@ -58,3 +58,47 @@ footer{color:var(--mut);font-size:12.5px;padding:0 0 40px}
 .cover.has-art .yr{display:none}
 .cover.has-art{justify-content:flex-end}
 .cover.has-art::before{content:"";position:absolute;inset:auto 0 0 0;height:45%;background:linear-gradient(transparent,rgba(0,0,0,.55));z-index:0}
+
+/* dettaglio album */
+.card{cursor:pointer}.card:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+dialog#dlg{margin:auto;background:var(--panel);color:var(--txt);border:1px solid var(--line);border-radius:20px;padding:0;width:min(860px,calc(100vw - 24px));max-height:calc(100dvh - 24px);overflow:auto;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+dialog#dlg::backdrop{background:rgba(5,5,9,.72);backdrop-filter:blur(6px)}
+dialog#dlg[open]{animation:dIn .22s ease-out}
+@keyframes dIn{from{opacity:0;transform:translateY(12px) scale(.98)}}
+.d-top{position:sticky;top:0;z-index:5;display:flex;justify-content:flex-end;gap:6px;padding:12px 12px 0;pointer-events:none}
+.d-top button{pointer-events:auto;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:rgba(11,11,16,.75);backdrop-filter:blur(8px);color:var(--txt);font:500 18px/1 Inter;cursor:pointer}
+.d-top button:hover:not(:disabled){border-color:var(--acc)}
+.d-top button:disabled{opacity:.3;cursor:default}
+#dBody{padding:0 28px 28px;margin-top:-24px}
+.d-main{display:grid;grid-template-columns:minmax(0,320px) 1fr;gap:28px;align-items:start}
+.d-cover{border-radius:14px;box-shadow:0 14px 40px rgba(0,0,0,.45)}
+.d-cover .yr{font-size:64px}
+.d-info{padding-top:30px;min-width:0}
+.d-info .tag{background:hsl(var(--h) 70% 62%/.18);color:hsl(var(--h) 80% 78%)}
+.d-info h2{font:700 clamp(26px,4vw,38px)/1.08 'Space Grotesk';letter-spacing:-.02em;margin:12px 0 4px;display:block;overflow-wrap:anywhere}
+.d-artist{background:none;border:0;padding:0;color:var(--acc);font:500 18px Inter;cursor:pointer;text-align:left}
+.d-artist:hover{text-decoration:underline}
+.d-meta{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 18px}
+.d-meta span{background:var(--panel2);border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:13px;color:#c9c8d8;display:inline-flex;align-items:center;gap:7px}
+.d-meta .fl img{height:13px;width:18px;border-radius:2px;object-fit:cover}
+.d-score{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.d-score b{font:700 44px/1 'Space Grotesk';color:#ffd54f}
+.d-score b.none{font-size:26px;color:var(--mut)}
+.d-score small{color:var(--mut)}
+.d-cmp{list-style:none;padding:0;margin:16px 0 20px;border-top:1px solid var(--line)}
+.d-cmp li{display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
+.d-cmp li span{flex:1;color:var(--mut)}
+.d-cmp em{font-style:normal;font-size:12.5px;border-radius:6px;padding:1px 7px;min-width:44px;text-align:center}
+.d-cmp em.up{background:rgba(94,234,212,.14);color:var(--acc2)}.d-cmp em.down{background:rgba(229,115,115,.14);color:#ef9a9a}
+.d-links{display:flex;flex-wrap:wrap;gap:8px}
+.d-links a{color:var(--txt);text-decoration:none;border:1px solid var(--line);background:var(--panel2);border-radius:10px;padding:8px 14px;font-size:13.5px}
+.d-links a:hover{border-color:var(--acc)}
+.d-h3{font:700 16px 'Space Grotesk';margin:30px 0 12px}.d-h3 span{color:var(--mut);font-weight:400}
+.d-others{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+.d-other{display:flex;align-items:center;gap:12px;padding:8px;border:1px solid var(--line);border-radius:12px;background:var(--panel2);color:var(--txt);text-decoration:none;min-width:0}
+.d-other:hover{border-color:var(--acc)}
+.d-other span{min-width:0}.d-other b{display:block;font:600 14px/1.3 'Space Grotesk';white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.d-other small{color:var(--mut);font-size:12.5px}
+.cover.mini{width:52px;flex:none;border-radius:8px;padding:0;justify-content:center;align-items:center}
+.cover.mini .yr{font-size:14px}.cover.mini::after{display:none}.cover.mini.has-art::before{display:none}
+@media(max-width:680px){.d-main{grid-template-columns:1fr;gap:4px}.d-cover{max-width:300px;width:100%;margin:0 auto}.d-info{padding-top:16px}#dBody{padding:0 18px 22px}}

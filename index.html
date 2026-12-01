@@ -51,6 +51,15 @@
   <footer>Dati dal foglio Excel «Album Ascoltati». I grafici si ricalcolano sui filtri attivi.</footer>
 </div>
 
+<dialog id="dlg" aria-labelledby="dTitle">
+  <div class="d-top">
+    <button class="d-nav" id="dPrev" aria-label="Album precedente">‹</button>
+    <button class="d-nav" id="dNext" aria-label="Album successivo">›</button>
+    <button class="d-close" id="dClose" aria-label="Chiudi">✕</button>
+  </div>
+  <div id="dBody"></div>
+</dialog>
+
 <script src="albums.js"></script>
 <script src="covers.js"></script>
 <script src="app.js"></script>
