@@ -474,7 +474,10 @@ const DATA = [
   { "t": "Discovery", "a": "Daft Punk", "y": 2001, "g": "Disco", "n": "Francia", "v": 8.4 },
   { "t": "Random Access Memory", "a": "Daft Punk", "y": 2013, "g": "Funk", "n": "Francia", "v": 8.4 },
   { "t": "Revelation", "a": "Timmy Trumpet", "y": 2026, "g": "EDM", "n": "Australia", "v": null },
-  { "t": "Sunshine", "a": "Jungle", "y": 2026, "g": "Soul", "n": "Regno Unito", "v": null }
+  { "t": "Sunshine", "a": "Jungle", "y": 2026, "g": "Soul", "n": "Regno Unito", "v": null },
+  { "t": "Sangha", "a": "Mace", "y": 2026, "g": "Urban", "n": "Italia", "v": 8.2 },
+  { "t": "Dopamine Chamber", "a": "Fontaines DC", "y": 2026, "g": "Rock", "n": "Irlanda", "v": 7.7 },
+  { "t": "Bass persuades", "a": "Miley Cyrus", "y": 2026, "g": "Pop", "n": "USA", "v": 6.7 }
 ];
 
 const FLAGS = {
