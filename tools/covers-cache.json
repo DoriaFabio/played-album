@@ -854,5 +854,37 @@
   "title": "Days Go By",
   "year": 2012,
   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6c/45/43/6c454347-ffc2-9849-869f-72a2ed3cb3ed/16UMGIM79349.rgb.jpg/100x100bb.jpg"
+ },
+ "Stromae|Racine Carrèe": {
+  "score": 0.168,
+  "id": 1547145883,
+  "artist": "Les Marteaux Pikettes",
+  "title": "Racine carrée de vos utopies",
+  "year": 2021,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/23/43/96/234396a0-45ba-5a9e-120e-13df95aa1d2c/195999255637.jpg/100x100bb.jpg"
+ },
+ "Ludovico Einaudi|In a Time Lapse": {
+  "score": 1.05,
+  "id": 1440772612,
+  "artist": "Ludovico Einaudi",
+  "title": "In a Time Lapse",
+  "year": 2013,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/13/fd/7b/13fd7bfd-125a-4493-dc85-96aef9c25562/12UMGIM65023.rgb.jpg/100x100bb.jpg"
+ },
+ "Nitro|Danger": {
+  "score": 1.05,
+  "id": 668739215,
+  "artist": "Nitro",
+  "title": "Danger",
+  "year": 2013,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/e7/d8/6d/e7d86d1a-465c-fa60-e1c5-c63e637e8eb8/886444066648.jpg/100x100bb.jpg"
+ },
+ "Lorde|Pure Heroine": {
+  "score": 0.25,
+  "id": 1719346215,
+  "artist": "Rearranging Blue",
+  "title": "Pure Heroine (Rock Version)",
+  "year": 2024,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/37/1c/6e/371c6e04-8c30-cf6c-9018-f4c25dac4ee9/198009482283.png/100x100bb.jpg"
  }
 }
