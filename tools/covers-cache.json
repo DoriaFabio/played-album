@@ -2011,5 +2011,1711 @@
   "year": 2021,
   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b5/1f/44/b51f445d-1384-ff2e-5f86-24bb6ead2a25/cover.jpg/100x100bb.jpg"
  },
- "Kaelan Mikla|Undir Koldum Norouljosum": null
+ "Kaelan Mikla|Undir Koldum Norouljosum": null,
+ "Andrea Cerrato|Casa": {
+  "score": 0.917,
+  "id": 1747459783,
+  "artist": "Andrea Cerrato",
+  "title": "CASA SU MAPS - Single",
+  "year": 2024,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c6/b5/9c/c6b59c50-8981-a767-029c-0895d81c3510/artwork.jpg/100x100bb.jpg"
+ },
+ "Blanco|Blu Celeste": {
+  "score": 0.168,
+  "id": 1692081093,
+  "artist": "Dicomyte",
+  "title": "Blu Celeste - Single",
+  "year": 2023,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/29/2d/b4/292db4ce-8de9-e3e9-9dba-5b58017879da/503351.jpg/100x100bb.jpg"
+ },
+ "Caparezza|Exuvia": {
+  "score": 0.85,
+  "id": 6804978059,
+  "artist": "瀬乃一郎",
+  "title": "Exuvia (feat. Koharu Rikka) - Single",
+  "year": 2026,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/af/ba/87/afba873f-a104-a44e-d4ba-eeab57d4d9ef/4550759932191_cover.png/100x100bb.jpg"
+ },
+ "Comete|Solo cose belle": {
+  "score": 1.05,
+  "id": 1569433708,
+  "artist": "COMETE",
+  "title": "Solo cose belle",
+  "year": 2021,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/00/7b/6b/007b6b73-401b-78e2-f061-e06cbe4cdece/886449330294.jpg/100x100bb.jpg"
+ },
+ "Cosmo|La terza estate dell'amore": {
+  "score": 1.05,
+  "id": 1566845099,
+  "artist": "Cosmo",
+  "title": "La terza estate dell'amore",
+  "year": 2021,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a7/b9/2a/a7b92a60-3c59-c3ef-df2c-c32dc413c5ff/886449153398.jpg/100x100bb.jpg"
+ },
+ "Fulminacci|Tante Care Cose": {
+  "score": 1.05,
+  "id": 1857809331,
+  "artist": "Fulminacci",
+  "title": "Tante care cose",
+  "year": 2021,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e8/61/0a/e8610a39-0e6f-8447-e577-001847817fdc/8057715017184.jpg/100x100bb.jpg"
+ },
+ "Gazzelle|Ok": {
+  "score": 1.05,
+  "id": 1548308738,
+  "artist": "Gazzelle",
+  "title": "OK",
+  "year": 2021,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/04/3a/67/043a6780-857c-4d49-7003-42320b903d4e/8057715012813.jpg/100x100bb.jpg"
+ },
+ "Il Tre|Ali": {
+  "score": 0.25,
+  "id": 1627712559,
+  "artist": "Alberto Giurioli",
+  "title": "Ali",
+  "year": 2011,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/fc/0d/59/fc0d5902-a944-d878-bf36-992b498ba1c6/cover.jpg/100x100bb.jpg"
+ },
+ "Leon Faun|C'Era Una Volta": {
+  "score": 0.25,
+  "id": 1771041577,
+  "artist": "Eneri",
+  "title": "C'era una volta",
+  "year": 2024,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/95/0b/17/950b175d-caf3-62c6-bce3-5c9bd5e31eae/artwork.jpg/100x100bb.jpg"
+ },
+ "Mace|OBE": {
+  "score": 0.9,
+  "id": 1723348803,
+  "artist": "Обе Две, Дмитрий Емельянов & ПАВЛОВА",
+  "title": "Мне это не подходит",
+  "year": 2021,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/3e/37/66/3e3766b7-2512-5196-12d5-18d2e36f9033/0.jpg/100x100bb.jpg"
+ },
+ "Madame|Madame": {
+  "score": 0.823,
+  "id": 1661423444,
+  "artist": "Madame Madame",
+  "title": "Don't Call Me Madame - Single",
+  "year": 2023,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/79/fe/64/79fe6470-6b82-e3c0-5361-36b7ad37ec09/artwork.jpg/100x100bb.jpg"
+ },
+ "Mahmood|Ghettolimpo": {
+  "score": 1.05,
+  "id": 1570610926,
+  "artist": "Mahmood",
+  "title": "Ghettolimpo",
+  "year": 2021,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ce/af/3a/ceaf3a27-0823-99b1-e25d-afa912e032c2/21UMGIM40996.rgb.jpg/100x100bb.jpg"
+ },
+ "Maneskin|Teatro d'ira Vol.1": {
+  "score": -0.3,
+  "id": 1440797967,
+  "artist": "Dove Cameron, Sofia Carson, China Anne McClain & Descendants – Cast",
+  "title": "Descendants 2 (Original TV Movie Soundtrack)",
+  "year": 2017,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c3/55/d8/c355d8ca-1b56-e758-7fc2-f27707d8e9cc/00050087368944.rgb.jpg/100x100bb.jpg"
+ },
+ "Marracash|Noi, Loro e gli altri": null,
+ "Nayt|DOOM": {
+  "score": 0.25,
+  "id": 1443468026,
+  "artist": "Clint Mansell",
+  "title": "Doom (Original Motion Picture Soundtrack)",
+  "year": 2005,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/c6/bd/0f/c6bd0fd0-6278-dc16-86ba-099049af07bd/00030206670295.rgb.jpg/100x100bb.jpg"
+ },
+ "Nayt|MOOD": {
+  "score": 0.25,
+  "id": 1495327847,
+  "artist": "Mild Minds",
+  "title": "MOOD",
+  "year": 2020,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/db/e4/9d/dbe49d33-4111-11b8-d6c0-b7412396d83b/5054429140170.png/100x100bb.jpg"
+ },
+ "Rkomi|Taxi driver": {
+  "score": 0.25,
+  "id": 1510231240,
+  "artist": "Roberto Dr. Blues Comolli",
+  "title": "Taxi Driver",
+  "year": 2020,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/0f/c9/44/0fc94480-872a-1bab-d961-6196cecb6a64/195079322914.jpg/100x100bb.jpg"
+ },
+ "Salmo|FLOP": {
+  "score": 0.25,
+  "id": 1466964347,
+  "artist": "(Abt",
+  "title": "Flöp",
+  "year": 1997,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/7a/49/c3/7a49c37b-86e7-9375-17bf-8e6372877e6d/5059137552307_cover.jpg/100x100bb.jpg"
+ },
+ "Girl in Red|If i could make it go quiet": {
+  "score": 1.05,
+  "id": 1563263518,
+  "artist": "girl in red",
+  "title": "If I Could Make It Go Quiet",
+  "year": 2021,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fa/4d/d5/fa4dd52c-18fb-dc7d-e573-7cde5b5e8048/5056167163121.jpg/100x100bb.jpg"
+ },
+ "Adele|30": {
+  "score": 1.05,
+  "id": 1590035691,
+  "artist": "Adele",
+  "title": "30",
+  "year": 2021,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/73/6d/7c/736d7cfb-c79d-c9a9-4170-5e71d008dea1/886449666430.jpg/100x100bb.jpg"
+ },
+ "Alfa mist|Bring Backs": {
+  "score": 1.05,
+  "id": 1544953732,
+  "artist": "Alfa Mist",
+  "title": "Bring Backs",
+  "year": 2021,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/57/27/f7/5727f790-f920-5f4a-72aa-981bb1f4b1ca/0045778778966.png/100x100bb.jpg"
+ },
+ "Coldplay|Music Of The Spheres": {
+  "score": 1.05,
+  "id": 1591893573,
+  "artist": "Coldplay",
+  "title": "Music Of The Spheres",
+  "year": 2021,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/fe/87/2c/fe872c2b-1c12-1c71-48f4-81bd5de6314d/190296384646.jpg/100x100bb.jpg"
+ },
+ "Ed Sheeran|=": {
+  "score": 1.05,
+  "id": 1581087024,
+  "artist": "Ed Sheeran",
+  "title": "=",
+  "year": 2021,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c5/d8/c6/c5d8c675-63e3-6632-33db-2401eabe574d/190296491412.jpg/100x100bb.jpg"
+ },
+ "Fred again…|Actual Life": {
+  "score": 0.917,
+  "id": 1660291042,
+  "artist": "Fred again..",
+  "title": "Actual Life 3 Piano (January 1 - September 9 2022) - EP",
+  "year": 2023,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/bb/bb/c9/bbbbc93e-3e44-7ba3-4044-2c88d3529726/5054197487613.jpg/100x100bb.jpg"
+ },
+ "Billie Eilish|Happier Than Ever": {
+  "score": 1.05,
+  "id": 1564530526,
+  "artist": "Billie Eilish",
+  "title": "Happier Than Ever",
+  "year": 2021,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/02/b7/6d/02b76dd3-4006-bc65-9f33-33b70a95222a/21UMGIM36684.rgb.jpg/100x100bb.jpg"
+ },
+ "Imagine Dragons|Mercury Act.1": {
+  "score": 0.743,
+  "id": 1617908569,
+  "artist": "Imagine Dragons",
+  "title": "Mercury - Acts 1 & 2",
+  "year": 2022,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/2d/54/70/2d5470e7-ab60-f062-7ac8-e950e9726cba/22UMGIM37171.rgb.jpg/100x100bb.jpg"
+ },
+ "Lil Nas X|Montero": {
+  "score": 1.05,
+  "id": 1586182256,
+  "artist": "Lil Nas X",
+  "title": "MONTERO",
+  "year": 2021,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/4b/42/21/4b422136-2cfd-222c-ca7c-7573bf23139c/886449537204.jpg/100x100bb.jpg"
+ },
+ "Madlib|Sound Ancestors": {
+  "score": 1.05,
+  "id": 1548810974,
+  "artist": "Madlib",
+  "title": "Sound Ancestors",
+  "year": 2021,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/5a/52/d1/5a52d117-68b4-d9e4-606d-1bb9fbd02902/MADLIB-SOUND_ANCESTORS-web1500_copy.jpg/100x100bb.jpg"
+ },
+ "Marshmello|Shockwave": {
+  "score": 1.05,
+  "id": 6803971794,
+  "artist": "Marshmello",
+  "title": "Shockwave",
+  "year": 2021,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ec/89/16/ec891693-9c87-c8b5-73b8-9b7c6ae32ded/735119953281_Cover.jpg/100x100bb.jpg"
+ },
+ "Silk Sonic|An Evening With Silk Sonic": {
+  "score": 0.983,
+  "id": 1612867237,
+  "artist": "Silk Sonic, Bruno Mars & Anderson .Paak",
+  "title": "An Evening With Silk Sonic",
+  "year": 2021,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c5/33/dc/c533dc8e-2baa-94f9-22be-e6e28945f932/075679754134.jpg/100x100bb.jpg"
+ },
+ "Two Feet|Max Maco is dead right?": {
+  "score": -0.3,
+  "id": 322024616,
+  "artist": "Fleetwood Mac",
+  "title": "Behind the Mask",
+  "year": 1990,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music/1b/ab/97/mzi.xbpiiuoe.jpg/100x100bb.jpg"
+ },
+ "X Ambassadors|The Beautiful Liar": {
+  "score": 1.05,
+  "id": 1578336778,
+  "artist": "X Ambassadors",
+  "title": "The Beautiful Liar",
+  "year": 2021,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/95/d4/f6/95d4f6ec-848b-1dc2-ee30-d6da48321df5/21UMGIM62959.rgb.jpg/100x100bb.jpg"
+ },
+ "John Mayer|Sob Rock": {
+  "score": 1.05,
+  "id": 1578974375,
+  "artist": "John Mayer",
+  "title": "Sob Rock",
+  "year": 2021,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/85/59/19/8559195a-a163-60db-c61f-82a8d80ae3f9/886449482177.jpg/100x100bb.jpg"
+ },
+ "Flume|Palaces": {
+  "score": 0.917,
+  "id": 1686424382,
+  "artist": "Flume",
+  "title": "Palaces (The Remixes, Pt. 3) - Single",
+  "year": 2023,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/04/3b/29/043b293e-6f86-30b4-8b98-c204513c5c41/5400863140601_cover.jpg/100x100bb.jpg"
+ },
+ "Stromae|Multitude": {
+  "score": 0.25,
+  "id": 280757370,
+  "artist": "Ovdk",
+  "title": "Multitude",
+  "year": 2008,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music/93/2d/60/mzi.jktrotau.jpg/100x100bb.jpg"
+ },
+ "The Weeknd|Dawn FM": {
+  "score": 1.05,
+  "id": 1603164027,
+  "artist": "The Weeknd",
+  "title": "Dawn FM",
+  "year": 2022,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/92/14/e3/9214e352-3322-3708-4903-cf5059c4985f/21UM1IM58861.rgb.jpg/100x100bb.jpg"
+ },
+ "Joji|Smithereens": {
+  "score": 1.05,
+  "id": 1776748879,
+  "artist": "Joji",
+  "title": "SMITHEREENS",
+  "year": 2022,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d0/2a/43/d02a433a-3ab8-9a94-b07d-1dc599b64966/93624864387.jpg/100x100bb.jpg"
+ },
+ "Ariete|Specchio": {
+  "score": 0.25,
+  "id": 1146459570,
+  "artist": "I melt",
+  "title": "Specchio",
+  "year": 2002,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/02/b4/e5/02b4e5fb-503b-d04a-3495-89395ae3d514/cover.jpg/100x100bb.jpg"
+ },
+ "Ernia|Io Non Ho Paura": {
+  "score": 0.25,
+  "id": 1330147813,
+  "artist": "Livida",
+  "title": "Io non ho paura",
+  "year": 2018,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/50/24/ec/5024ec4b-e6e8-489e-7998-9a663d99b330/cover.jpg/100x100bb.jpg"
+ },
+ "Il Pagante|Devastante": {
+  "score": 0.25,
+  "id": 6799783280,
+  "artist": "Alyosha Vallucci",
+  "title": "Devastante",
+  "year": 2026,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/07/28/2d/07282df9-30b2-5b71-bc6b-3d858926d533/artwork.jpg/100x100bb.jpg"
+ },
+ "Mezzosangue|Sete": {
+  "score": 1.05,
+  "id": 1656438757,
+  "artist": "Mezzosangue",
+  "title": "SETE",
+  "year": 2022,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/37/9f/e9/379fe9cb-0374-c35c-07a1-86e5bf6ca8ce/196589692023.jpg/100x100bb.jpg"
+ },
+ "Murubutu|Storie d'amore con pioggia": {
+  "score": 0.052,
+  "id": 1822125168,
+  "artist": "Papi James",
+  "title": "Storie d'amore sotto la pioggia",
+  "year": 2025,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4a/60/0c/4a600c89-3390-4b82-db99-579d83f77a74/artwork.jpg/100x100bb.jpg"
+ },
+ "Pinguini Tattici|Fake News": {
+  "score": 0.983,
+  "id": 1689586330,
+  "artist": "Pinguini Tattici Nucleari",
+  "title": "Fake News",
+  "year": 2022,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/e9/8e/6a/e98e6a20-3b09-5ea3-e672-cb63e7dcecfd/196871146449.jpg/100x100bb.jpg"
+ },
+ "PSICOLOGI|Trauma": {
+  "score": 0.25,
+  "id": 6825463438,
+  "artist": "ptasinski & Rj Pasin",
+  "title": "trauma",
+  "year": 2026,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/98/1f/59/981f59e0-b35f-2f53-393b-5a3a82727f80/612891311495.jpg/100x100bb.jpg"
+ },
+ "Rancore|Xenoverso": {
+  "score": 1.05,
+  "id": 1611141453,
+  "artist": "Rancore",
+  "title": "XENOVERSO",
+  "year": 2022,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e3/e2/19/e3e21907-7298-57ab-2ae6-e4391e1d4e23/22UMGIM19588.rgb.jpg/100x100bb.jpg"
+ },
+ "Sangiovanni|Cadere Volare": {
+  "score": 0.14,
+  "id": 1887906144,
+  "artist": "Stella Giorgi & Rocco Di Donato",
+  "title": "Volare o cadere - Single",
+  "year": 2026,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b2/57/df/b257dfe9-2cf8-f72a-c574-d15177e6e84a/cover.jpg/100x100bb.jpg"
+ },
+ "Sick Luke|X2": {
+  "score": 0.933,
+  "id": 1089891295,
+  "artist": "עברי לידר",
+  "title": "X2",
+  "year": 2016,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/48/ac/35/48ac358f-5aac-3fd1-a361-736555d25cdd/Helicon_X2_Sets_Ivri.jpg/100x100bb.jpg"
+ },
+ "Tananai|Rave, Eclissi": {
+  "score": 0.603,
+  "id": 1812501674,
+  "artist": "디제이쿨러",
+  "title": "Rave Eclipse - Single",
+  "year": 2025,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/26/eb/69/26eb6990-9c25-a8c3-193b-58fb7760a03f/artwork.jpg/100x100bb.jpg"
+ },
+ "Tha Supreme|C@ra++ere s?ec!@le": {
+  "score": -0.153,
+  "id": 1467927116,
+  "artist": "Choir of St John’s College, Cambridge & The Choir of King's College, Cambridge",
+  "title": "J.S. Bach & C.P.E. Bach: Magnificats - Scarlatti: Messa di Santa Cecilia",
+  "year": 1998,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/2d/10/c7/2d10c741-7736-42fa-1616-dea3982e91a0/06UMGIM64919.rgb.jpg/100x100bb.jpg"
+ },
+ "Nu Genea|Bar mediterraneo": {
+  "score": 1.05,
+  "id": 1628693795,
+  "artist": "Nu Genea",
+  "title": "Bar Mediterraneo",
+  "year": 2022,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/a3/19/f2/a319f247-937a-54bd-1c5b-37dbfae26320/8053307091945.jpg/100x100bb.jpg"
+ },
+ "Kygo|Thrill Of The Chase": {
+  "score": 1.05,
+  "id": 1653448529,
+  "artist": "Kygo",
+  "title": "Thrill Of The Chase",
+  "year": 2022,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/96/c7/1b/96c71bf7-7d5d-9dc0-1643-d241c9ca4b6c/196589585011.jpg/100x100bb.jpg"
+ },
+ "Hardwell|Rebels Never Die": {
+  "score": 0.168,
+  "id": 1796051153,
+  "artist": "Neonfeuer",
+  "title": "Rebels Never Die - Single",
+  "year": 2025,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/60/60/23/606023b5-ef89-ef7b-c174-b927dc31c7ed/artwork.jpg/100x100bb.jpg"
+ },
+ "Martin Garrix|Sentio": {
+  "score": 1.05,
+  "id": 1621522781,
+  "artist": "Martin Garrix",
+  "title": "Sentio",
+  "year": 2022,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ba/f0/ad/baf0ada8-e7b7-3067-1efe-2edb3c2f4b15/8720623452001.png/100x100bb.jpg"
+ },
+ "Sub Zero Project|Renaissance of Rave": {
+  "score": 0.968,
+  "id": 1617831766,
+  "artist": "Sub Zero Project",
+  "title": "Renaissance of Rave - Single",
+  "year": 2022,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/29/da/36/29da362d-94aa-b6b0-53d2-e125d1536f55/5404027311746.png/100x100bb.jpg"
+ },
+ "Alt J|The Dream": {
+  "score": 0.3,
+  "id": 1625934373,
+  "artist": "Ese 40'z",
+  "title": "The Dream",
+  "year": 2022,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/8a/dd/13/8add13c9-bf98-73b7-2541-44324b80d5a5/artwork.jpg/100x100bb.jpg"
+ },
+ "Arctic Monkeys|The Car": {
+  "score": 1.05,
+  "id": 1639369016,
+  "artist": "Arctic Monkeys",
+  "title": "The Car",
+  "year": 2022,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/44/8e/cf/448ecfff-7f7d-286c-8a4a-b631eeeefedb/887828045563.png/100x100bb.jpg"
+ },
+ "Foals|Life is yours": {
+  "score": 1.05,
+  "id": 1608050741,
+  "artist": "Foals",
+  "title": "Life Is Yours",
+  "year": 2022,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f3/bc/df/f3bcdf5e-4a18-d699-b47e-3cfe9fb2684d/190296242441.jpg/100x100bb.jpg"
+ },
+ "Fred again…|Actual Life 3": {
+  "score": 0.917,
+  "id": 1660291042,
+  "artist": "Fred again..",
+  "title": "Actual Life 3 Piano (January 1 - September 9 2022) - EP",
+  "year": 2023,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/bb/bb/c9/bbbbc93e-3e44-7ba3-4044-2c88d3529726/5054197487613.jpg/100x100bb.jpg"
+ },
+ "Harry Styles|Harry's house": {
+  "score": 1.05,
+  "id": 1615584999,
+  "artist": "Harry Styles",
+  "title": "Harry's House",
+  "year": 2022,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2a/19/fb/2a19fb85-2f70-9e44-f2a9-82abe679b88e/886449990061.jpg/100x100bb.jpg"
+ },
+ "Kasabian|The Alchemist's Euphoria": {
+  "score": -0.08,
+  "id": 1069045850,
+  "artist": "Aardvark Alchemist",
+  "title": "Euphoria - Single",
+  "year": 2015,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music69/v4/52/0c/92/520c920c-89d9-32fc-bd45-2a961a35424b/cover.jpg/100x100bb.jpg"
+ },
+ "Muse|Will Of The People": {
+  "score": 0.3,
+  "id": 1646037463,
+  "artist": "Paul Weller",
+  "title": "Will Of The People",
+  "year": 2022,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/44/df/45/44df4554-4848-cf9b-cd63-4238303d8607/22UMGIM70685.rgb.jpg/100x100bb.jpg"
+ },
+ "Placebo|Never Let Me Go": {
+  "score": 0.25,
+  "id": 436972256,
+  "artist": "Summer Heart",
+  "title": "Never Let Me Go",
+  "year": 2011,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music/49/66/0b/mzi.epdkmect.jpg/100x100bb.jpg"
+ },
+ "Tom Odell|Best Day Of My Life": {
+  "score": 0.85,
+  "id": 1778590488,
+  "artist": "谭维维",
+  "title": "Best Day of My Life - Single",
+  "year": 2016,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9f/45/37/9f45377a-9215-9d86-2650-99fc5695c087/8721253244349.png/100x100bb.jpg"
+ },
+ "Wet Leg|Wet Leg": {
+  "score": 0.67,
+  "id": 1584802858,
+  "artist": "Wet Leg",
+  "title": "Wet Dream - Single",
+  "year": 2021,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f7/fa/b3/f7fab37d-2e80-d27a-3718-bad739200376/887829125684.png/100x100bb.jpg"
+ },
+ "Swedish House M.|Paradise Again": {
+  "score": 0.983,
+  "id": 1618326443,
+  "artist": "Swedish House Mafia",
+  "title": "Paradise Again",
+  "year": 2022,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/1d/69/ce/1d69ce80-94d7-841c-3055-9625ee4be2b1/22UMGIM34907.rgb.jpg/100x100bb.jpg"
+ },
+ "Beyoncè|Renaissance": {
+  "score": 1.05,
+  "id": 1636789969,
+  "artist": "Beyoncé",
+  "title": "RENAISSANCE",
+  "year": 2022,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/fe/ba/43/feba43be-99e8-ad8c-9fad-1bfdea7a4e98/196589344267.jpg/100x100bb.jpg"
+ },
+ "Broken Bells|Into The Blue": {
+  "score": 1.05,
+  "id": 1627111805,
+  "artist": "Broken Bells",
+  "title": "INTO THE BLUE",
+  "year": 2022,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/5a/36/d1/5a36d193-b149-e8a4-f3e2-bcc0b5b72853/5056167173670.jpg/100x100bb.jpg"
+ },
+ "Gryffin|Alive": {
+  "score": 1.05,
+  "id": 1651498809,
+  "artist": "Gryffin",
+  "title": "Alive",
+  "year": 2022,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/09/ee/16/09ee169b-1f5e-1c35-d05c-02945774794d/22UM1IM18761.rgb.jpg/100x100bb.jpg"
+ },
+ "Imagine Dragons|Mercury Act.2": {
+  "score": 0.793,
+  "id": 1617908569,
+  "artist": "Imagine Dragons",
+  "title": "Mercury - Acts 1 & 2",
+  "year": 2022,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/2d/54/70/2d5470e7-ab60-f062-7ac8-e950e9726cba/22UMGIM37171.rgb.jpg/100x100bb.jpg"
+ },
+ "Interpol|The Other Side Of Make-Bel": {
+  "score": 0.218,
+  "id": 1617817413,
+  "artist": "Maybe Tomorrow",
+  "title": "The Other Side Of",
+  "year": 2022,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/40/23/51/402351fe-29d9-7d72-d1b3-d69aaec13700/5063011007852_cover.jpg/100x100bb.jpg"
+ },
+ "Jvke|This is what ____ feels like": {
+  "score": 1.05,
+  "id": 1640157064,
+  "artist": "JVKE",
+  "title": "this is what ____ feels like (Vol. 1-4)",
+  "year": 2022,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8d/1a/7b/8d1a7b44-316f-7c7f-4380-935673fb697a/5056167175650.jpg/100x100bb.jpg"
+ },
+ "Kendrick Lamar|Mr Morale & The Big Stepper": {
+  "score": 0.968,
+  "id": 1626194593,
+  "artist": "Kendrick Lamar",
+  "title": "Mr. Morale & The Big Steppers",
+  "year": 2022,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/eb/44/c9/eb44c9e1-401e-b118-6254-7b9a10888c39/22UMGIM52376.rgb.jpg/100x100bb.jpg"
+ },
+ "Odesza|The Last Goodbye": {
+  "score": 1.05,
+  "id": 1612664558,
+  "artist": "ODESZA",
+  "title": "The Last Goodbye",
+  "year": 2022,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/65/88/8f/65888f9c-e9ee-1e98-ef4c-66f98329e9a3/5054429154962.png/100x100bb.jpg"
+ },
+ "RHCP|Return of the dream canteen": null,
+ "Steve Aoki|Hiroquest: genesis": null,
+ "Sub Urban|Hive": {
+  "score": 1.05,
+  "id": 1618915479,
+  "artist": "Sub Urban",
+  "title": "HIVE",
+  "year": 2022,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f4/c7/4f/f4c74f06-bf6b-c444-e308-6c4ff1056eff/093624870401.jpg/100x100bb.jpg"
+ },
+ "The Score|Metamorph": {
+  "score": 1.05,
+  "id": 1609107036,
+  "artist": "The Score",
+  "title": "Metamorph",
+  "year": 2022,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/6c/3d/cc/6c3dcc59-9198-d526-e832-4b3f938a4f57/192641943683_Cover.jpg/100x100bb.jpg"
+ },
+ "Two Feet|Shape & Form": {
+  "score": 0.218,
+  "id": 1637904711,
+  "artist": "Deas",
+  "title": "Shape & Form - EP",
+  "year": 2022,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/ab/e4/8a/abe48a42-416b-043b-4326-5720b1cfed61/8790001369962.png/100x100bb.jpg"
+ },
+ "Yeah Yeah Yeahs|Cool It down": {
+  "score": 1.05,
+  "id": 1623182974,
+  "artist": "Yeah Yeah Yeahs",
+  "title": "Cool It Down",
+  "year": 2022,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/c7/62/af/c762af34-925d-779b-8dc0-d047df9d2ed4/33490.jpg/100x100bb.jpg"
+ },
+ "Nicki Nicole|Alma": {
+  "score": 0.383,
+  "id": 1590930232,
+  "artist": "Christina Aguilera, Becky G & NICKI NICOLE",
+  "title": "Pa Mis Muchachas (feat. Nathy Peluso) - Single",
+  "year": 2021,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/7f/5c/a4/7f5ca407-f836-c5b4-da94-14cdf54c5d8c/886449655359.jpg/100x100bb.jpg"
+ },
+ "Lost Frequencies|All Stand Together": {
+  "score": 1.05,
+  "id": 1732710652,
+  "artist": "Lost Frequencies",
+  "title": "All Stand Together",
+  "year": 2023,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e6/b9/6f/e6b96f91-de19-37b7-bd78-51ea713ad28a/196871892698.jpg/100x100bb.jpg"
+ },
+ "Blank Banshee|4D": {
+  "score": 1.05,
+  "id": 1702504795,
+  "artist": "Blank Banshee",
+  "title": "4D",
+  "year": 2023,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a3/e9/df/a3e9dff7-2189-c788-afbd-6a698e6fa5ef/198025849855.jpg/100x100bb.jpg"
+ },
+ "Grandson|I Love You, I'm trying": {
+  "score": 0.168,
+  "id": 1095885429,
+  "artist": "Aaradhna",
+  "title": "I Love You",
+  "year": 2006,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/23/4c/6f/234c6f92-8904-752a-cdba-7e96f87897a6/cover.jpg/100x100bb.jpg"
+ },
+ "Habstrakt|Heritage": {
+  "score": 0.25,
+  "id": 406247282,
+  "artist": "Sebastian Demrey & Jimmy Lahaie",
+  "title": "Heritage",
+  "year": 2010,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/37/86/e8/3786e886-bf63-7f67-7302-8bdfaf505f0f/mzi.mmjrlliw.jpg/100x100bb.jpg"
+ },
+ "Ariete|La notte": {
+  "score": 1.05,
+  "id": 1706410776,
+  "artist": "ARIETE",
+  "title": "LA NOTTE",
+  "year": 2023,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/e9/76/e9/e976e995-f507-a661-d249-16874aa2e90c/23UMGIM85924.rgb.jpg/100x100bb.jpg"
+ },
+ "Calcutta|Relax": {
+  "score": 1.05,
+  "id": 1711219502,
+  "artist": "Calcutta",
+  "title": "RELAX",
+  "year": 2023,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/86/40/5d/86405d39-3210-3dcd-1d22-12561ba924a1/196871509893.jpg/100x100bb.jpg"
+ },
+ "Coez x Frah Quintale|Lovebars": {
+  "score": 0.96,
+  "id": 1698326722,
+  "artist": "Coez & Frah Quintale",
+  "title": "Lovebars",
+  "year": 2023,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/df/7d/1d/df7d1de2-6d7e-2c73-515b-a65b4f2f350f/5054197752896.jpg/100x100bb.jpg"
+ },
+ "Gazzelle|Dentro": {
+  "score": 1.05,
+  "id": 1857813899,
+  "artist": "Gazzelle",
+  "title": "DENTRO",
+  "year": 2023,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/41/d9/8b/41d98b2a-0f87-fc16-a506-eb07ce17d628/8057715992092.jpg/100x100bb.jpg"
+ },
+ "Geolier|Il Coraggio Dei Bambini": {
+  "score": -0.19,
+  "id": 1771427636,
+  "artist": "Bruno Tognolini & Antonello Murgia",
+  "title": "INNO DEL CORAGGIO - Single",
+  "year": 2024,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9a/bc/58/9abc588d-d0ae-b802-b3f0-aa40d7f4f146/859794978138_cover.jpg/100x100bb.jpg"
+ },
+ "gianMaria|Mostro": {
+  "score": 1.05,
+  "id": 1685260132,
+  "artist": "gIANMARIA",
+  "title": "MOSTRO",
+  "year": 2023,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b8/a2/84/b8a2848c-0ae9-44e3-7b1e-4c8f29ed0a1f/196871097956.jpg/100x100bb.jpg"
+ },
+ "Il Tre|Invisibili": {
+  "score": 0.25,
+  "id": 6828221854,
+  "artist": "Jacopo Uno",
+  "title": "Invisibili",
+  "year": 2026,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d3/4a/52/d34a52d4-48ab-5706-9a4a-b1b0b8887e1f/artwork.jpg/100x100bb.jpg"
+ },
+ "Madame|L'amore": {
+  "score": 0.25,
+  "id": 1299040675,
+  "artist": "Carmelo Zappulla",
+  "title": "L'amore",
+  "year": 2010,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/7d/78/2c/7d782ca7-33cd-644a-7d98-c002be441350/dj.byquaqvz.jpg/100x100bb.jpg"
+ },
+ "Maneskin|Rush!": {
+  "score": 0.5,
+  "id": 1701785543,
+  "artist": "Måneskin",
+  "title": "HONEY (ARE U COMING?) - Single",
+  "year": 2023,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/04/85/f9/0485f96c-ccbc-068b-901b-9ae34b574007/196871323666.jpg/100x100bb.jpg"
+ },
+ "Meduza|MEDUZA": {
+  "score": 1.05,
+  "id": 1706519076,
+  "artist": "MEDUZA",
+  "title": "MEDUZA",
+  "year": 2023,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/57/f4/71/57f47132-388e-ef8f-fd12-b36ae031e4dc/23UM1IM04992.rgb.jpg/100x100bb.jpg"
+ },
+ "Nitro|Outsider": {
+  "score": 0.3,
+  "id": 1701431201,
+  "artist": "GOVI",
+  "title": "Outsider",
+  "year": 2023,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/81/95/ce/8195ceba-c435-6d76-aa7f-2b5c32940e02/artwork.jpg/100x100bb.jpg"
+ },
+ "Salmo & Noyz Narcos|Cvlt": {
+  "score": 0.3,
+  "id": 1702359227,
+  "artist": "Morn Mill",
+  "title": "CVLT",
+  "year": 2023,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/07/03/1e/07031eda-0799-9274-c3f6-cbe96764a363/cover.jpg/100x100bb.jpg"
+ },
+ "Sfera Ebbasta|X2VR": {
+  "score": -0.25,
+  "id": 1710644819,
+  "artist": "Stray Kids",
+  "title": "ROCK-STAR",
+  "year": 2023,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/36/cc/6d/36cc6d5f-1be5-188e-ce54-80f57b023791/8809928950532_Cover.jpg/100x100bb.jpg"
+ },
+ "Tropico|Chiamami quando la magia": {
+  "score": 0.968,
+  "id": 1706483227,
+  "artist": "Tropico",
+  "title": "Chiamami Quando La Magia Finisce",
+  "year": 2023,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e5/18/81/e5188188-a26f-b540-5eba-a223f587d288/196871453486.jpg/100x100bb.jpg"
+ },
+ "Alan Walker|Walkerworld": null,
+ "Ballinciaga|Postkort Alicante": null,
+ "Tiesto|Drive": {
+  "score": 0.3,
+  "id": 1679631813,
+  "artist": "The Defiants",
+  "title": "Drive",
+  "year": 2023,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/21/e0/00/21e000fc-60af-4885-f02f-b316d012d547/197188243982.jpg/100x100bb.jpg"
+ },
+ "Disclosure|Alchemy": {
+  "score": 0.25,
+  "id": 1766777394,
+  "artist": "Third Ear Band",
+  "title": "Alchemy (2019 Remastered & Expanded Edition)",
+  "year": 1969,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6a/6d/3a/6a6d3aae-0afd-27c0-f434-141fed63d623/5037300011776.jpg/100x100bb.jpg"
+ },
+ "Ed Sheeran|-": {
+  "score": 1.05,
+  "id": 1673804537,
+  "artist": "Ed Sheeran",
+  "title": "- (Deluxe)",
+  "year": 2023,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c2/4c/36/c24c3631-08b8-b576-345a-259b395f8dbd/5054197591464.jpg/100x100bb.jpg"
+ },
+ "Fred again…|Secret Life": {
+  "score": 0.25,
+  "id": 695734630,
+  "artist": "Jakub Rene Kosik",
+  "title": "Secret Life",
+  "year": 2013,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/b6/e0/af/b6e0af34-4513-2e2f-6658-329f1046e3fa/cover_10062186.jpg/100x100bb.jpg"
+ },
+ "Gorillaz|Cracker Island": {
+  "score": 0.917,
+  "id": 1629438366,
+  "artist": "Gorillaz",
+  "title": "Cracker Island (feat. Thundercat) - Single",
+  "year": 2022,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/8e/a2/63/8ea263bd-ba4d-1513-69ee-92d45b827c1b/5054197188619.jpg/100x100bb.jpg"
+ },
+ "Sam Smith|Gloria": {
+  "score": 1.05,
+  "id": 1680907429,
+  "artist": "Sam Smith",
+  "title": "Gloria (Special Edition)",
+  "year": 2023,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/3c/ea/b8/3ceab8cc-b932-9e43-cffb-18dcac80ab30/23UMGIM38271.rgb.jpg/100x100bb.jpg"
+ },
+ "Young Father|Heavy Heavy": {
+  "score": 0.25,
+  "id": 1737247656,
+  "artist": "Jamaram & Acoustic Night Allstars",
+  "title": "Heavy Heavy",
+  "year": 2015,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/65/df/34/65df34aa-9cbb-f00e-affe-a30d98f252e8/4023136010039.jpg/100x100bb.jpg"
+ },
+ "Jungle|Volcano": {
+  "score": 0.25,
+  "id": 1437211120,
+  "artist": "Desrrat",
+  "title": "Volcano",
+  "year": 2018,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/31/55/1d/31551d52-61a1-28e9-8876-a7e4bda48cac/artwork.jpg/100x100bb.jpg"
+ },
+ "Barry Can't Swim|When Will We Land?": {
+  "score": 0.56,
+  "id": 1678563176,
+  "artist": "Barry Can't Swim",
+  "title": "Some Day I Will (feat. Hawi) - Single",
+  "year": 2020,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ec/85/c4/ec85c4d3-8689-d7f6-598f-f7ea2c6f69e9/5060786568571.jpg/100x100bb.jpg"
+ },
+ "100 gecs|10000 gecs": {
+  "score": 0.45,
+  "id": 1497804338,
+  "artist": "100 gecs",
+  "title": "ringtone (feat. Charli XCX, Rico Nasty, Kero Kero Bonito) [remix] - Single",
+  "year": 2020,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/f9/68/f9/f968f9b0-d87c-b674-cbb4-ddcd44d04d32/075679824318.jpg/100x100bb.jpg"
+ },
+ "30 Seconds to Mars|It's the end of the world but": {
+  "score": 0.27,
+  "id": 1440839104,
+  "artist": "Thirty Seconds to Mars",
+  "title": "A Beautiful Lie",
+  "year": 2005,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b3/59/d0/b359d085-aa84-aae8-d03c-5305d0bb0111/16UMGIM34076.rgb.jpg/100x100bb.jpg"
+ },
+ "Hotel Ugly|Ugly Duck": {
+  "score": 1.05,
+  "id": 1674855469,
+  "artist": "Hotel Ugly",
+  "title": "Ugly Duck",
+  "year": 2023,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/55/12/53/5512536e-8cfb-b5fa-6ab4-ba722070767f/67834134-c874-4124-a8c6-c539d9710954.jpg/100x100bb.jpg"
+ },
+ "Illenium|Illenium": {
+  "score": 0.45,
+  "id": 1417599606,
+  "artist": "ILLENIUM",
+  "title": "Take You Down - Single",
+  "year": 2018,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/43/66/f7/4366f78e-4d3c-ed27-1892-66fe3240cd62/18UMGIM45091.rgb.jpg/100x100bb.jpg"
+ },
+ "Kaytraminè|Kaytraminè": null,
+ "Lana Del Rey|Did you know that there's..": {
+  "score": 0.529,
+  "id": 1626309364,
+  "artist": "Lana Del Rey & Father John Misty",
+  "title": "Buddy's Rendezvous",
+  "year": 2022,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/99/7b/7d/997b7d31-e1a0-f4ff-5c70-d200d7cb0342/5400863088118_cover.jpg/100x100bb.jpg"
+ },
+ "Marshmello|Sugar Papi": {
+  "score": 0.168,
+  "id": 1724527576,
+  "artist": "Autumn's Midnight",
+  "title": "Sugar Papi - Single",
+  "year": 2024,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/48/19/06/481906f8-9090-be01-0200-c983b513aef4/artwork.jpg/100x100bb.jpg"
+ },
+ "Travis Scott|Utopia": {
+  "score": 1.05,
+  "id": 1708274558,
+  "artist": "Travis Scott",
+  "title": "UTOPIA",
+  "year": 2023,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/7d/4f/94/7d4f9468-56e1-3a2d-7186-c8088170ef58/196871341899.jpg/100x100bb.jpg"
+ },
+ "Fontaines DC|Romance": {
+  "score": 0.25,
+  "id": 199182398,
+  "artist": "Simone Kopmajer",
+  "title": "Romance",
+  "year": 2005,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music/96/88/48/mzi.qrqomylm.tif/100x100bb.jpg"
+ },
+ "Anna|Vera Baddie": {
+  "score": 0.823,
+  "id": 6833106824,
+  "artist": "Anna Sient Sieee",
+  "title": "Sono la vera Baddie - Single",
+  "year": 2026,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3b/ae/57/3bae5738-2bc7-a716-63f5-b24a0a8a288d/859750827593_cover.jpg/100x100bb.jpg"
+ },
+ "Capo Plaza|Ferite": {
+  "score": 0.25,
+  "id": 6828337204,
+  "artist": "Tramontana",
+  "title": "Ferite",
+  "year": 2025,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/06/07/98/060798db-9a3b-08da-152e-6112ee3965ee/artwork.jpg/100x100bb.jpg"
+ },
+ "Club Dogo|Club Dogo": {
+  "score": 0.603,
+  "id": 1866645545,
+  "artist": "DOGO",
+  "title": "DENTRO DEL CLUB - Single",
+  "year": 2025,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/73/0a/92/730a92b3-db5d-eb0b-bd26-3f81ad788c72/26700.jpg/100x100bb.jpg"
+ },
+ "Cosmo|Sulle ali del cavallo bianco": {
+  "score": 1.05,
+  "id": 1789791784,
+  "artist": "Cosmo",
+  "title": "Sulle ali del cavallo bianco",
+  "year": 2024,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/65/ec/8a/65ec8aae-77d8-a481-2728-32a6b93e037a/196872786323.jpg/100x100bb.jpg"
+ },
+ "Dargen D'Amico|Ciao America": {
+  "score": 1.05,
+  "id": 1727723275,
+  "artist": "Dargen D'Amico",
+  "title": "Ciao America",
+  "year": 2024,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/8a/7a/ef/8a7aefaf-82df-b627-d344-af13c33b5a1d/24UMGIM08784.rgb.jpg/100x100bb.jpg"
+ },
+ "Lamante|In memoria di": {
+  "score": 1.05,
+  "id": 1882533856,
+  "artist": "Lamante",
+  "title": "In Memoria Di",
+  "year": 2024,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0e/01/b6/0e01b66e-41c9-8690-7bc9-c6a414722bd8/8057715108301.jpg/100x100bb.jpg"
+ },
+ "Lazza|Locura": {
+  "score": 0.25,
+  "id": 6797487634,
+  "artist": "Joka Diablo",
+  "title": "Locura",
+  "year": 2026,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/85/15/57/85155787-3a0c-28d1-5da1-2238cd37d378/820233965347.jpg/100x100bb.jpg"
+ },
+ "Mace|Maya": {
+  "score": 0.3,
+  "id": 1734467885,
+  "artist": "Sleep Symphony",
+  "title": "Maya",
+  "year": 2024,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/f0/76/26/f07626fb-51df-c5bb-2bd5-e7db8e319427/859784965476_cover.jpg/100x100bb.jpg"
+ },
+ "Mahmood|Nei letti degli altri": null,
+ "Marracash|E' Finita la Pace": {
+  "score": 0.168,
+  "id": 1862115742,
+  "artist": "Brics",
+  "title": "È finita la pace - Single",
+  "year": 2025,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b4/18/fa/b418fa35-de98-e41b-cb31-910051821ea0/artwork.jpg/100x100bb.jpg"
+ },
+ "Mezzosangue|Musica cicatrene": {
+  "score": -0.08,
+  "id": 1594969720,
+  "artist": "Tramontana",
+  "title": "Cicatrici & Cicatrene - Single",
+  "year": 2021,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/6a/57/f6/6a57f65b-6ada-31d5-93d3-99c3ef5739f9/21UM1IM41706.rgb.jpg/100x100bb.jpg"
+ },
+ "Nayt|Lettera Q": {
+  "score": -0.3,
+  "id": 203708420,
+  "artist": "Bruce Springsteen",
+  "title": "Born In the U.S.A.",
+  "year": 1984,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/32/72/68/327268ba-b9dd-b322-2a16-bdd0212df48c/074643865326.jpg/100x100bb.jpg"
+ },
+ "Pinguini Tattici|Hello World": {
+  "score": 0.432,
+  "id": 1849691222,
+  "artist": "Pinguini Tattici Nucleari",
+  "title": "Amaro - Single",
+  "year": 2024,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/62/95/f9/6295f925-8215-006d-efc4-9017b8af8b40/196873776507.jpg/100x100bb.jpg"
+ },
+ "PSICOLOGI|DIY": {
+  "score": 0.25,
+  "id": 6821764762,
+  "artist": "Taylor Moss",
+  "title": "DIY",
+  "year": 2026,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6e/b2/83/6eb28372-53fd-e71a-6827-5a8bafd6530b/5064090765688_cover.jpg/100x100bb.jpg"
+ },
+ "Stabber|Trueno": {
+  "score": 0.218,
+  "id": 1770515328,
+  "artist": "Hakuna Group Music",
+  "title": "Trueno - Single",
+  "year": 2024,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/53/3b/44/533b44f7-7611-176f-53ac-90ca2f16ffbd/151419.jpg/100x100bb.jpg"
+ },
+ "Thasup & Mara Sattei|Casa Gospel": {
+  "score": 0.84,
+  "id": 1780348761,
+  "artist": "tha Supreme & Mara Sattei",
+  "title": "CASA GOSPEL",
+  "year": 2024,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d7/cc/a4/d7cca4b8-ce35-89db-de3c-94387dcb54b9/196872667882.jpg/100x100bb.jpg"
+ },
+ "Yungest Moonstar|Sfaciolate Mixtape": null,
+ "Girl in Red|I'm doing it again baby!": {
+  "score": 0.1,
+  "id": 6783822844,
+  "artist": "Drunk Girl",
+  "title": "I'M DOING WORSE THAN YOU THINK - Single",
+  "year": 2025,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ad/93/17/ad9317f0-e3dc-d8a9-e987-df8b1c4b4f4a/1157860.jpg/100x100bb.jpg"
+ },
+ "Armin Van Buuren|Breathe In": {
+  "score": 1.05,
+  "id": 1720145379,
+  "artist": "Armin van Buuren",
+  "title": "Breathe In",
+  "year": 2024,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/06/53/5d065315-9f01-cc5e-72a5-286089abf3f7/8718522444746.png/100x100bb.jpg"
+ },
+ "Artemas|Pretty": {
+  "score": 0.89,
+  "id": 1727324196,
+  "artist": "Artemas",
+  "title": "if u think i'm pretty - Single",
+  "year": 2023,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/37/38/68/373868ba-81b4-f261-6f7b-321d9ef1d1d8/198090336021.jpg/100x100bb.jpg"
+ },
+ "Artemas|Yustyna": null,
+ "Bring Me The Hor.|Post Human: Nex Gen": {
+  "score": -0.3,
+  "id": 1695951888,
+  "artist": "NewJeans",
+  "title": "NewJeans 2nd EP 'Get Up'",
+  "year": 2023,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d3/4b/7e/d34b7e1e-af3b-43b6-2949-7a8c652a1bc9/196922462726_Cover.jpg/100x100bb.jpg"
+ },
+ "Calvin Harris|96 Month": {
+  "score": 0.968,
+  "id": 1761396204,
+  "artist": "Calvin Harris",
+  "title": "96 Months",
+  "year": 2024,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/af/89/49/af894922-cf13-9a8d-95ce-59ba0b1f971c/196872370911.jpg/100x100bb.jpg"
+ },
+ "Charli XCX|BRAT": {
+  "score": 0.5,
+  "id": 1736230132,
+  "artist": "Charli xcx",
+  "title": "Von dutch a. g. cook remix featuring addison rae - Single",
+  "year": 2024,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5a/42/4c/5a424c34-d30e-dcd6-884a-e8270e1e3e49/075679652751.jpg/100x100bb.jpg"
+ },
+ "Coldplay|Moon Music": {
+  "score": 1.05,
+  "id": 1751728791,
+  "artist": "Coldplay",
+  "title": "Moon Music",
+  "year": 2024,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/af/3c/0f/af3c0fe2-1c4f-8499-67a8-14a8e41fdbf8/5021732410535.jpg/100x100bb.jpg"
+ },
+ "Fred again…|Ten Days": {
+  "score": 0.72,
+  "id": 1783364880,
+  "artist": "Fred again..",
+  "title": "two more days - Single",
+  "year": 2024,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/00/18/26/001826cf-00fa-b38c-c4bd-f89510432f34/5021732543820.jpg/100x100bb.jpg"
+ },
+ "Jamie xx|In Waves": {
+  "score": 0.5,
+  "id": 1716686955,
+  "artist": "Jamie xx",
+  "title": "It's So Good - Single",
+  "year": 2024,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0c/5a/a1/0c5aa12e-593a-d22f-0456-eb558f19cbee/889030034946.png/100x100bb.jpg"
+ },
+ "¥$|Vultures 1": {
+  "score": 0.85,
+  "id": 1814328813,
+  "artist": "Gem in Eye",
+  "title": "Vultures 1 - Single",
+  "year": 2025,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f8/a4/a3/f8a4a3e5-74ef-1a6e-847c-99738fee9e99/artwork.jpg/100x100bb.jpg"
+ },
+ "Benson Boone|Fireworks & rollerblades": {
+  "score": 1.05,
+  "id": 1736051351,
+  "artist": "Benson Boone",
+  "title": "Fireworks & Rollerblades",
+  "year": 2024,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a5/c1/9c/a5c19c62-d641-93b4-2800-e74778569f5f/093624852483.jpg/100x100bb.jpg"
+ },
+ "Billie Eilish|Hit me Hard And Soft": {
+  "score": 1.05,
+  "id": 1739659134,
+  "artist": "Billie Eilish",
+  "title": "HIT ME HARD AND SOFT",
+  "year": 2024,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/92/9f/69/929f69f1-9977-3a44-d674-11f70c852d1b/24UMGIM36186.rgb.jpg/100x100bb.jpg"
+ },
+ "Childish Gambino|Bando Stone and the new w.": {
+  "score": 0.45,
+  "id": 1771723600,
+  "artist": "Childish Gambino",
+  "title": "Kauai",
+  "year": 2014,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/34/92/4c/34924c06-ec84-8919-2b9e-5408bb2d8cc5/0044003178335_Cover.jpg/100x100bb.jpg"
+ },
+ "Childish Gambino|Atavista": {
+  "score": 0.168,
+  "id": 1720003088,
+  "artist": "Mercythrone",
+  "title": "Atavista Culto Ceremonial - EP",
+  "year": 2023,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/85/ef/9e/85ef9efe-56d5-86c4-3e23-12073fd172ab/artwork.jpg/100x100bb.jpg"
+ },
+ "Eminem|The death of Slim Shady": {
+  "score": 1.05,
+  "id": 1758367372,
+  "artist": "Eminem",
+  "title": "The Death of Slim Shady (Coup De Grâce)",
+  "year": 2024,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0d/86/51/0d865117-46e2-e8ee-c10f-23abf3396899/24UMGIM76442.rgb.jpg/100x100bb.jpg"
+ },
+ "Green Day|Saviors": {
+  "score": 0.3,
+  "id": 1738231239,
+  "artist": "Ident",
+  "title": "Saviors",
+  "year": 2024,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b3/53/4a/b3534a23-bf56-ffb2-c65e-b4fcbad4ee9f/5063440277444_cover.jpg/100x100bb.jpg"
+ },
+ "Justin Timberlake|Everything i thought it was": {
+  "score": 1.05,
+  "id": 1735346389,
+  "artist": "Justin Timberlake",
+  "title": "Everything I Thought It Was",
+  "year": 2024,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/66/bf/33/66bf3383-c668-88ed-6d72-732a253d577b/196871926942.jpg/100x100bb.jpg"
+ },
+ "Kendrick Lamar|GNX": {
+  "score": 1.05,
+  "id": 1781316864,
+  "artist": "Kendrick Lamar",
+  "title": "GNX",
+  "year": 2024,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/54/28/14/54281424-eece-0935-299d-fdd2ab403f92/24UM1IM28978.rgb.jpg/100x100bb.jpg"
+ },
+ "Marcus King|Mood Swings": {
+  "score": 1.05,
+  "id": 1734921729,
+  "artist": "Marcus King",
+  "title": "Mood Swings",
+  "year": 2024,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/29/b5/8c/29b58cc3-1a8e-44fb-c584-787bb18acabe/24UMGIM06976.rgb.jpg/100x100bb.jpg"
+ },
+ "MGMT|Loss Of Life": {
+  "score": 0.3,
+  "id": 1742312797,
+  "artist": "Zwinge",
+  "title": "The Loss of Life",
+  "year": 2024,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/88/1b/33/881b33d7-6025-48f1-a884-4591987ee090/artwork.jpg/100x100bb.jpg"
+ },
+ "Shaboozey|Where i've been, isn't where": {
+  "score": 0.968,
+  "id": 1749591710,
+  "artist": "Shaboozey",
+  "title": "Where I've Been, Isn't Where I'm Going",
+  "year": 2024,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/be/db/81/bedb81c3-ca23-a1b9-f275-59e46ae4fdb1/197342625517_cover.jpg/100x100bb.jpg"
+ },
+ "Sleater-Kinney|Little Rope": {
+  "score": 1.05,
+  "id": 1706544250,
+  "artist": "Sleater-Kinney",
+  "title": "Little Rope",
+  "year": 2024,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/5c/c7/e7/5cc7e770-5ddd-a75c-4cd8-8cde63ce7d48/23CRGIM37153.rgb.jpg/100x100bb.jpg"
+ },
+ "The Black Keys|Ohio Player": {
+  "score": 0.968,
+  "id": 1768164542,
+  "artist": "The Black Keys",
+  "title": "Ohio Players (Trophy Edition)",
+  "year": 2024,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/23/7e/e9/237ee9df-889e-4690-d967-3bc4f79a0e36/075597897517.jpg/100x100bb.jpg"
+ },
+ "Tyler The Creator|Chromakopia": {
+  "score": 1.05,
+  "id": 1789446415,
+  "artist": "Tyler, The Creator",
+  "title": "CHROMAKOPIA",
+  "year": 2024,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b6/ef/ee/b6efeefa-fc99-37d1-ad21-0d769b2a4958/196872796971.jpg/100x100bb.jpg"
+ },
+ "Gracie Abrams|The secret of us": {
+  "score": 1.05,
+  "id": 1775580883,
+  "artist": "Gracie Abrams",
+  "title": "The Secret of Us (Deluxe)",
+  "year": 2024,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d2/f8/99/d2f89987-d2a5-45a5-1746-c0841c7e9843/24UM1IM17286.rgb.jpg/100x100bb.jpg"
+ },
+ "Tame Impala|Deadbeat": {
+  "score": 0.45,
+  "id": 1497230760,
+  "artist": "Tame Impala",
+  "title": "The Slow Rush",
+  "year": 2020,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/65/e3/e7/65e3e740-b69f-f5cb-f2e6-7dedb5265ac9/19UMGIM96748.rgb.jpg/100x100bb.jpg"
+ },
+ "5SOS|Everyone's a star": {
+  "score": 0.3,
+  "id": 1850324054,
+  "artist": "5 Seconds of Summer",
+  "title": "EVERYONE'S A STAR! (Fully Evolved)",
+  "year": 2025,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/73/e0/89/73e08935-9c83-f8ba-785e-c7823d2e205a/25UM1IM74669.rgb.jpg/100x100bb.jpg"
+ },
+ "Tate McRae|So close to what": {
+  "score": 1.05,
+  "id": 1801831565,
+  "artist": "Tate McRae",
+  "title": "So Close To What",
+  "year": 2025,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e0/e2/fd/e0e2fdd8-e166-35a9-c23d-d9d1eab36943/196872983029.jpg/100x100bb.jpg"
+ },
+ "The Weeknd|Hurry Up Tomorrow": {
+  "score": 1.05,
+  "id": 1793702595,
+  "artist": "The Weeknd",
+  "title": "Hurry Up Tomorrow",
+  "year": 2025,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/13/fd/a3/13fda38d-fc63-ddc3-1cf2-c09251adc532/25UMGIM09489.rgb.jpg/100x100bb.jpg"
+ },
+ "Oklou|Choke enough": {
+  "score": 1.05,
+  "id": 1777803124,
+  "artist": "Oklou",
+  "title": "choke enough",
+  "year": 2025,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bd/f0/f9/bdf0f98d-5eea-b5bc-2091-7a8298768df7/5056556148289_cover.jpg/100x100bb.jpg"
+ },
+ "Zoe Mc Pherson|Upside down": {
+  "score": 1.05,
+  "id": 1790392887,
+  "artist": "Zoë Mc Pherson",
+  "title": "Upside Down",
+  "year": 2025,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d8/79/fc/d879fc10-5611-3d70-3014-52bf13aceb3e/5050580842434.png/100x100bb.jpg"
+ },
+ "Paul Kalkbrenner|The Essence": {
+  "score": 1.05,
+  "id": 1825411012,
+  "artist": "Paul Kalkbrenner",
+  "title": "THE ESSENCE",
+  "year": 2025,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6d/1d/40/6d1d4086-ff1c-60a0-bf69-8e2cc7bbb23e/196873365657.jpg/100x100bb.jpg"
+ },
+ "Caparezza|Orbit orbit": {
+  "score": 0.823,
+  "id": 1762491223,
+  "artist": "Rezz",
+  "title": "Orbit - Single",
+  "year": 2020,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3c/6b/bc/3c6bbc9d-5ec8-0de6-2a7c-1511dee6faf2/24SYMIM14347.rgb.jpg/100x100bb.jpg"
+ },
+ "Charlie Charles|La bella confusione": {
+  "score": -0.007,
+  "id": 6825646960,
+  "artist": "WILD",
+  "title": "CHE BELLA CONFUSIONE - Single",
+  "year": 2026,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b5/8b/61/b58b61a8-642e-8cfe-311d-3d3966c825b7/artwork.jpg/100x100bb.jpg"
+ },
+ "EMMA|Era l'inizio": {
+  "score": 1.05,
+  "id": 1814647592,
+  "artist": "EMMA",
+  "title": "ERA L’INIZIO",
+  "year": 2025,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/55/c8/a5/55c8a5b2-60cf-fb8d-1280-b9428629828a/5034644696416.jpg/100x100bb.jpg"
+ },
+ "Ernia|Per soldi e per amore": {
+  "score": 0.14,
+  "id": 6772444827,
+  "artist": "Richard",
+  "title": "Amore Per Soldi - Single",
+  "year": 2026,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/79/34/f77934c5-0a52-f521-0b89-6c533a16522c/7333583501545.jpg/100x100bb.jpg"
+ },
+ "Eugenio in via..|L'amore è tutto": {
+  "score": 0.983,
+  "id": 1796224618,
+  "artist": "Eugenio In Via Di Gioia",
+  "title": "L'amore è tutto",
+  "year": 2025,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/95/49/ac/9549ac47-5b35-c569-6479-b46cf62a0ffd/8053307095417.jpg/100x100bb.jpg"
+ },
+ "Fabri Fibra|Mentre Los Angeles brucia": null,
+ "Golden years|Fuori Menu": {
+  "score": 1.05,
+  "id": 1812424671,
+  "artist": "Golden Years",
+  "title": "FUORI MENÙ",
+  "year": 2025,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8d/77/35/8d773563-7458-2825-0372-462ba9f65089/196873126838.jpg/100x100bb.jpg"
+ },
+ "La nina|Furesta": {
+  "score": 1.05,
+  "id": 1790190237,
+  "artist": "LA NIÑA",
+  "title": "FURÈSTA",
+  "year": 2025,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2d/27/3d/2d273d2d-b1e7-964d-dc42-418d125e1912/4099964148411.jpg/100x100bb.jpg"
+ },
+ "Lucio Corsi|Volevo essere un duro": {
+  "score": 1.05,
+  "id": 1801968482,
+  "artist": "Lucio Corsi",
+  "title": "Volevo essere un duro",
+  "year": 2025,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/49/6c/3a/496c3a33-f613-8f5f-5e28-911f5ae1143b/25UMGIM45845.rgb.jpg/100x100bb.jpg"
+ },
+ "Mezzosangue|Viscerale": {
+  "score": 0.25,
+  "id": 1300187612,
+  "artist": "IoChiSono?",
+  "title": "Viscerale",
+  "year": 2018,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/ab/a3/19/aba31944-501c-0e9e-fec9-f2920674edf8/cover.jpg/100x100bb.jpg"
+ },
+ "Moder|Poco dopo mezzanotte": {
+  "score": -0.007,
+  "id": 6793592920,
+  "artist": "Bianca Valenti",
+  "title": "La Città Dopo Mezzanotte",
+  "year": 2026,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cd/fb/ce/cdfbce00-1fc4-8c1e-6666-de043a1206a4/1229405.jpg/100x100bb.jpg"
+ },
+ "Murubutu|La vita segreta delle città": {
+  "score": 1.05,
+  "id": 1795172770,
+  "artist": "Murubutu",
+  "title": "La vita segreta delle città",
+  "year": 2025,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9c/10/e3/9c10e3f0-adb5-0cfe-9a11-938ee09315ef/cover.jpg/100x100bb.jpg"
+ },
+ "Nitro|Incubi": {
+  "score": 0.25,
+  "id": 6777078623,
+  "artist": "METALGIBBA",
+  "title": "INCUBI",
+  "year": 2026,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8b/22/70/8b22706e-7328-f80a-963b-4030971b5f2a/artwork.jpg/100x100bb.jpg"
+ },
+ "Noyz Narcos|Funny Games": {
+  "score": 0.3,
+  "id": 1833829964,
+  "artist": "seeking bust",
+  "title": "Funny Games",
+  "year": 2025,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f9/6d/ce/f96dce4c-2cb8-d781-cb4a-4038c78e5ff4/artwork.jpg/100x100bb.jpg"
+ },
+ "Patagarri|L'ultima ruota del caravan": {
+  "score": 0.983,
+  "id": 1808064866,
+  "artist": "I patagarri",
+  "title": "L'ultima ruota del Caravan",
+  "year": 2025,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ce/f4/6b/cef46b7f-766d-c46d-61dc-30c102b349e6/5021732755605.jpg/100x100bb.jpg"
+ },
+ "Salmo|Ranch": {
+  "score": 0.25,
+  "id": 1490173867,
+  "artist": "Various Artists",
+  "title": "The Ranch (A Netflix Original Series Official Soundtrack)",
+  "year": 2020,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/f3/31/1f/f3311f5d-4ce8-35d8-523f-9feea6821b97/715187952966.png/100x100bb.jpg"
+ },
+ "Tropico|Soli e disperati nel mare mer.": {
+  "score": 0.968,
+  "id": 1840890624,
+  "artist": "Tropico",
+  "title": "Soli E Disperati Nel Mare Meraviglioso",
+  "year": 2025,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/42/46/c2/4246c26f-e367-4927-7544-373316d7be15/25UM1IM34895.rgb.jpg/100x100bb.jpg"
+ },
+ "Venerus|Speriamo": {
+  "score": 1.05,
+  "id": 1846724404,
+  "artist": "Venerus",
+  "title": "Speriamo",
+  "year": 2025,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/34/8e/bb/348ebb16-09f4-0dbd-c515-90fba5b69b14/25UM1IM49935.rgb.jpg/100x100bb.jpg"
+ },
+ "Bad Bunny|Debi Tirar Mas Fotos": {
+  "score": 0.45,
+  "id": 1575007987,
+  "artist": "Bad Bunny",
+  "title": "De Museo - Single",
+  "year": 2021,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/9e/f2/88/9ef288ab-9ab5-630f-255f-26d609cd91f8/196292052268.jpg/100x100bb.jpg"
+ },
+ "Florence + the mach.|Everybody Scream": {
+  "score": 0.983,
+  "id": 1849230704,
+  "artist": "Florence + the Machine",
+  "title": "Everybody Scream (Chamber Version)",
+  "year": 2025,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/11/03/b0/1103b060-c9c4-8dac-7b0a-02a4cdabf985/25UM1IM72432.rgb.jpg/100x100bb.jpg"
+ },
+ "Puma Blue|Antichamber": {
+  "score": 1.05,
+  "id": 1792018197,
+  "artist": "Puma Blue",
+  "title": "antichamber",
+  "year": 2025,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6b/2c/6f/6b2c6f91-7923-dbb7-17ed-9ee37137574a/5400863181192_cover.jpg/100x100bb.jpg"
+ },
+ "Wet Leg|Moisturizer": {
+  "score": 0.933,
+  "id": 1615915251,
+  "artist": "방어진",
+  "title": "Moisturizer",
+  "year": 2006,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/50/e8/e5/50e8e5c3-3092-7a99-69fa-8387ad551a49/8806384518313_cover.jpg/100x100bb.jpg"
+ },
+ "Barry Can't Swim|Loner": {
+  "score": 0.25,
+  "id": 1669977560,
+  "artist": "David J & Comrades",
+  "title": "Loner",
+  "year": 2023,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/14/7f/c1/147fc1d9-44b8-fa81-afd0-61b6a536f06b/artwork.jpg/100x100bb.jpg"
+ },
+ "Rosalia|Lux": {
+  "score": 0.45,
+  "id": 1436309944,
+  "artist": "ROSALÍA",
+  "title": "EL MAL QUERER",
+  "year": 2018,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/2c/55/e1/2c55e13f-15d8-1c7c-1826-c5fa55deaa8f/886447217139.jpg/100x100bb.jpg"
+ },
+ "Clipse|Let God Sort Em Out": {
+  "score": 0.983,
+  "id": 1825917340,
+  "artist": "Clipse, Pusha T & Malice",
+  "title": "Let God Sort Em Out",
+  "year": 2025,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3b/a4/97/3ba497f7-a590-6e1a-01ae-7f34169018ed/1625.jpg/100x100bb.jpg"
+ },
+ "Sabrina Carpenter|Man's best friend": {
+  "score": 1.05,
+  "id": 1836002188,
+  "artist": "Sabrina Carpenter",
+  "title": "Man’s Best Friend",
+  "year": 2025,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1f/60/6e/1f606e12-c37f-4218-5e20-602286429c31/25UMGIM81699.rgb.jpg/100x100bb.jpg"
+ },
+ "Sombr|I barely know her": {
+  "score": 1.05,
+  "id": 1832087626,
+  "artist": "sombr",
+  "title": "I Barely Know Her",
+  "year": 2025,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/79/87/33/798733c3-e926-b1ef-435b-6a2dd7993171/093624827795.jpg/100x100bb.jpg"
+ },
+ "The neightbourhood|(((((Ultrasound)))))": {
+  "score": 0.933,
+  "id": 1372031877,
+  "artist": "陶喆",
+  "title": "樂之路",
+  "year": 2003,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/07/64/7c/07647c3b-8864-7d39-1823-dd993e7cd69f/825646871223.jpg/100x100bb.jpg"
+ },
+ "Twenty One Pilots|Breach": {
+  "score": 1.05,
+  "id": 1827507396,
+  "artist": "twenty one pilots",
+  "title": "Breach",
+  "year": 2025,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1a/13/dc/1a13dc15-b07d-c302-4f04-080b67591628/075679609908.jpg/100x100bb.jpg"
+ },
+ "Tyler The Creator|Don't Tap the glass": {
+  "score": 1.05,
+  "id": 1828766736,
+  "artist": "Tyler, The Creator",
+  "title": "DON'T TAP THE GLASS",
+  "year": 2025,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9e/2b/93/9e2b93b7-43a9-e814-e0ae-c55a1b7e17d6/196873463513.jpg/100x100bb.jpg"
+ },
+ "Vulfpeck|Clarity of Cal": {
+  "score": 1.05,
+  "id": 1787556302,
+  "artist": "Vulfpeck",
+  "title": "Clarity of Cal",
+  "year": 2025,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f5/e7/c3/f5e7c332-58fa-ba88-92bc-40bf1e87ff43/199066334034.jpg/100x100bb.jpg"
+ },
+ "Gener8ion|Love & tears": {
+  "score": 0.9,
+  "id": 6782125476,
+  "artist": "GENER8ION & Yannis",
+  "title": "Love & Tears - Single",
+  "year": 2026,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fa/35/64/fa3564ec-c849-0110-8286-a24af5ddf512/823375249412_Cover.jpg/100x100bb.jpg"
+ },
+ "Andrea Cerrato|VERO": {
+  "score": 1.05,
+  "id": 1869606279,
+  "artist": "Andrea Cerrato",
+  "title": "VERO",
+  "year": 2026,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0e/88/8c/0e888c62-8337-ffd7-97a1-d2918aabceec/5026854533988.jpg/100x100bb.jpg"
+ },
+ "Madame|Disincanto": {
+  "score": 0.968,
+  "id": 1881934391,
+  "artist": "Madame",
+  "title": "DISINCANTO - Single",
+  "year": 2026,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2d/e2/b6/2de2b69e-6b56-0f5f-6d1e-2cfd75acddb6/26UMGIM24739.rgb.jpg/100x100bb.jpg"
+ },
+ "Nayt|Io individuo": {
+  "score": -0.3,
+  "id": 1737508554,
+  "artist": "El Individuo",
+  "title": "Soy - EP",
+  "year": 2018,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/48/2b/d3/482bd3e3-51b1-c331-bfc8-f20564b74093/193483029337_cover.jpg/100x100bb.jpg"
+ },
+ "Rancore|Tarek da colorare": {
+  "score": 1.05,
+  "id": 1887630364,
+  "artist": "Rancore",
+  "title": "TAREK DA COLORARE",
+  "year": 2026,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4b/5f/02/4b5f02b9-d807-3063-c232-38dbf31d8549/26UMGIM32162.rgb.jpg/100x100bb.jpg"
+ },
+ "Nu Genea|People of the moon": {
+  "score": 1.05,
+  "id": 1893765826,
+  "artist": "Nu Genea",
+  "title": "People of the Moon",
+  "year": 2026,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/87/6d/91/876d919f-8332-98ed-f0aa-b4b75460a901/820233069830.jpg/100x100bb.jpg"
+ },
+ "Ultimo|Il giorno che aspettavo": {
+  "score": 0.45,
+  "id": 1840348366,
+  "artist": "Ultimo",
+  "title": "Colpa Delle Favole",
+  "year": 2019,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/20/54/f1/2054f128-16f9-4077-e332-5878f2ef76ff/3615936866780.jpg/100x100bb.jpg"
+ },
+ "Geolier|Tutto è possibile": {
+  "score": 0.25,
+  "id": 1774203048,
+  "artist": "Mirko Santini",
+  "title": "Tutto è possibile",
+  "year": 2024,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cb/32/b8/cb32b892-ecf6-6205-13ea-98e89fe71def/cover.jpg/100x100bb.jpg"
+ },
+ "Charli XCX|Wuthering Heights": {
+  "score": 1.05,
+  "id": 1852566184,
+  "artist": "Charli xcx",
+  "title": "Wuthering Heights",
+  "year": 2026,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a8/e6/66/a8e6669b-9028-900c-adb9-05d4ddee4625/075679591906.jpg/100x100bb.jpg"
+ },
+ "Gorillaz|The mountain": {
+  "score": 0.45,
+  "id": 850585388,
+  "artist": "Gorillaz",
+  "title": "The Fall",
+  "year": 2010,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/4b/aa/d4/4baad4eb-dba2-6190-9bd7-7d415ad518ad/825646291007.jpg/100x100bb.jpg"
+ },
+ "Harry Styles|Kiss all the time, disco occas.": {
+  "score": 0.968,
+  "id": 1870984032,
+  "artist": "Harry Styles",
+  "title": "Kiss All The Time. Disco, Occasionally.",
+  "year": 2026,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/07/41/6a/07416a78-38b9-2d47-7ce8-8a52a44c510f/196874010112.jpg/100x100bb.jpg"
+ },
+ "Charli XCX|Music, Fashion, Film": {
+  "score": 0.45,
+  "id": 1255207566,
+  "artist": "Charli xcx",
+  "title": "Boys - Single",
+  "year": 2017,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/f1/63/74/f1637468-35dd-89f4-eee4-62dafeb74646/190295767228.jpg/100x100bb.jpg"
+ },
+ "Raye|This music may contain hope": {
+  "score": 1.05,
+  "id": 1871085677,
+  "artist": "RAYE",
+  "title": "THIS MUSIC MAY CONTAIN HOPE.",
+  "year": 2026,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/50/05/10/5005106d-bb8a-32db-1172-f18405cf4a46/820200038890.jpg/100x100bb.jpg"
+ },
+ "Bruno Mars|The romantic": {
+  "score": 1.05,
+  "id": 1866732792,
+  "artist": "Bruno Mars",
+  "title": "The Romantic",
+  "year": 2026,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ed/46/bf/ed46bf4e-7cb9-965a-54f3-03059977fe6c/075679589293.jpg/100x100bb.jpg"
+ },
+ "Madison Beer|Locket": {
+  "score": 1.05,
+  "id": 1846949115,
+  "artist": "Madison Beer",
+  "title": "locket",
+  "year": 2026,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/40/7f/ea/407feabc-a261-4dc3-dc57-50c7a0e72c0d/196873675152.jpg/100x100bb.jpg"
+ },
+ "Steve Lacy|Oh yeah?": {
+  "score": 0.45,
+  "id": 1208244166,
+  "artist": "Steve Lacy",
+  "title": "Dark Red - Single",
+  "year": 2017,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b2/6c/ca/b26ccaaa-3f64-a9af-49e7-990f8cc814c8/5054526103160.jpg/100x100bb.jpg"
+ },
+ "Daft Punk|Discovery": {
+  "score": 1.05,
+  "id": 697194953,
+  "artist": "Daft Punk",
+  "title": "Discovery",
+  "year": 2001,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fd/4a/77/fd4a77db-0ebc-d043-41a2-f32fa1bb0fb4/dj.qrikkdwj.jpg/100x100bb.jpg"
+ },
+ "Daft Punk|Random Access Memory": {
+  "score": 0.793,
+  "id": 1673536063,
+  "artist": "Daft Punk",
+  "title": "Random Access Memories (10th Anniversary Edition)",
+  "year": 2013,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/86/b1/92/86b192cf-ceb6-6e51-9361-dc4a35e95d22/196589921154.jpg/100x100bb.jpg"
+ },
+ "Timmy Trumpet|Revelation": {
+  "score": 0.968,
+  "id": 6807782832,
+  "artist": "Timmy Trumpet",
+  "title": "REVELATIONS",
+  "year": 2026,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ab/65/0d/ab650d97-2e7b-7390-6fb0-e6c5a0b288a4/1200220042852.jpg/100x100bb.jpg"
+ },
+ "Jungle|Sunshine": {
+  "score": 1.05,
+  "id": 1886730527,
+  "artist": "Jungle",
+  "title": "Sunshine",
+  "year": 2026,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9a/8e/bb/9a8ebb8b-2363-4e2a-b52e-9786decb80a1/820200658401.jpg/100x100bb.jpg"
+ },
+ "Mace|Sangha": {
+  "score": 0.45,
+  "id": 1626848007,
+  "artist": "MACE",
+  "title": "OLTRE",
+  "year": 2022,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/99/d2/94/99d29488-f8d8-5733-bd0a-ac09452527ae/22UMGIM52088.rgb.jpg/100x100bb.jpg"
+ },
+ "Fontaines DC|Dopamine Chamber": {
+  "score": -0.03,
+  "id": 6832315818,
+  "artist": "C30 UNIQ",
+  "title": "Dopamine Chaser - Single",
+  "year": 2026,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/67/83/bc/6783bc78-581c-b507-be8d-cfb48b9b5985/artwork.jpg/100x100bb.jpg"
+ },
+ "Miley Cyrus|Bass persuades": {
+  "score": 1.05,
+  "id": 6807197456,
+  "artist": "Miley Cyrus",
+  "title": "Bass Persuades",
+  "year": 2026,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ff/af/51/ffaf51a6-d711-6f92-a5d6-f90e98014f0f/075679564061.jpg/100x100bb.jpg"
+ }
 }
