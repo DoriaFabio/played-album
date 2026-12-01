@@ -1,5 +1,6 @@
 const FIMG={};Object.entries(FLAGS).forEach(([k,v])=>{const i=new Image();i.onload=()=>charts.cNaz&&charts.cNaz.draw();i.src=v;FIMG[k]=i});
 DATA.forEach((d,i)=>d.i=i);
+const COV=typeof COVERS!=='undefined'?COVERS:{};
 const $=id=>document.getElementById(id);
 const dec=y=>Math.floor(y/10)*10;
 const cnt=(arr,f)=>{const m=new Map();arr.forEach(x=>{const k=f(x);m.set(k,(m.get(k)||0)+1)});return m};
@@ -28,8 +29,10 @@ function filtered(){
 }
 function card(x){
   const rate=x.v!=null?`<span class="rate">★ ${x.v.toFixed(1).replace(/\.0$/,'')}</span>`:`<span class="rate none">n.d.</span>`;
-  return `<article class="card" style="--h:${hue(x.g)}"><div class="cover">${rate}<div class="yr">${x.y}</div><span class="tag">${esc(x.g)}</span></div>
-  <div class="info"><h4>${esc(x.t)}</h4><p>${esc(x.a)}</p><div class="meta"><span class="fl" title="${esc(x.n)}"><img src="${FLAGS[x.n]}" alt="${esc(x.n)}" loading="lazy"></span><span>Anni ${dec(x.y)}</span></div></div></article>`;
+  const src=COV[x.a+'|'+x.t];
+  const art=src?`<img class="art" src="${esc(src)}" alt="Copertina di ${esc(x.t)}" loading="lazy" decoding="async" onerror="this.parentNode.classList.remove('has-art');this.remove()">`:'';
+  return `<article class="card" style="--h:${hue(x.g)}"><div class="cover${src?' has-art':''}">${art}${rate}<div class="yr">${x.y}</div><span class="tag">${esc(x.g)}</span></div>
+  <div class="info"><h4>${esc(x.t)}</h4><p>${esc(x.a)}</p><div class="meta"><span class="fl" title="${esc(x.n)}"><img src="${FLAGS[x.n]}" alt="${esc(x.n)}" loading="lazy"></span><span>${x.y}</span></div></div></article>`;
 }
 function renderGrid(){
   const g=$('grid');
