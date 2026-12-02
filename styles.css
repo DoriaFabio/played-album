@@ -1,104 +1,693 @@
-:root{--bg:#0b0b10;--panel:#14141c;--panel2:#1a1a25;--line:#262634;--txt:#ecebf3;--mut:#8b8aa0;--acc:#b388ff;--acc2:#5eead4}
-*{box-sizing:border-box;margin:0}
-body{background:var(--bg);color:var(--txt);font:15px/1.5 Inter,system-ui,sans-serif;
-background-image:radial-gradient(900px 400px at 85% -5%,rgba(179,136,255,.14),transparent),radial-gradient(700px 400px at 0% 0%,rgba(94,234,212,.07),transparent);background-repeat:no-repeat}
-.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
-header{padding:56px 0 28px}
-.eyebrow{color:var(--acc2);font:500 12px 'Space Grotesk';letter-spacing:.18em;text-transform:uppercase}
-h1{font:700 clamp(38px,7vw,72px)/1 'Space Grotesk';letter-spacing:-.03em;margin:10px 0 8px}
-h1 span{background:linear-gradient(90deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
-header p{color:var(--mut);max-width:560px}
-.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:28px 0 8px}
-.kpi{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
-.kpi b{display:block;font:700 30px 'Space Grotesk';letter-spacing:-.02em}
-.kpi small{color:var(--mut);font-size:12.5px}
-.kpi b.sm{font-size:20px;line-height:1.3;padding-top:6px}
-h2{font:700 20px 'Space Grotesk';margin:34px 0 14px;display:flex;align-items:center;gap:10px}
-h2 em{font:400 13px Inter;color:var(--mut);font-style:normal}
-.charts{display:grid;grid-template-columns:repeat(12,1fr);gap:14px}
-.card-c{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px 18px 14px;min-width:0}
-.card-c h3{font:500 13px 'Space Grotesk';color:var(--mut);letter-spacing:.06em;text-transform:uppercase;margin-bottom:10px}
-.card-c .box{position:relative;height:260px}
-.c4{grid-column:span 4}.c6{grid-column:span 6}.c8{grid-column:span 8}
-.gen{grid-column:1/5;grid-row:1/3;display:flex;flex-direction:column}.gen .box{flex:1;min-height:560px;height:auto}
-.yr8{grid-column:5/13}.dec{grid-column:5/9}.naz{grid-column:9/13}.val{grid-column:1/5}.art{grid-column:5/13}
-@media(max-width:900px){.gen,.yr8,.dec,.naz,.val,.art{grid-column:1/-1;grid-row:auto}.gen .box{min-height:600px}}
-.bar{position:sticky;top:0;z-index:20;background:rgba(11,11,16,.85);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);margin-top:30px}
-.bar .wrap{display:flex;flex-wrap:wrap;gap:10px;padding:12px 20px}
-input,select{background:var(--panel2);color:var(--txt);border:1px solid var(--line);border-radius:10px;padding:9px 12px;font:inherit;outline:none}
-input:focus,select:focus{border-color:var(--acc)}
-input[type=search]{flex:1 1 220px}
-select{flex:0 1 160px}
-.chk{display:flex;align-items:center;gap:7px;color:var(--mut);font-size:14px;cursor:pointer;padding:0 6px}
-.chk input{accent-color:var(--acc)}
-button.reset{background:none;color:var(--acc);border:1px solid var(--line);border-radius:10px;padding:9px 14px;cursor:pointer;font:inherit}
-button.reset:hover{border-color:var(--acc)}
-.count{color:var(--mut);margin:18px 0 12px;font-size:14px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;transition:transform .18s,border-color .18s}
-.card:hover{transform:translateY(-4px);border-color:hsl(var(--h) 70% 60%/.7)}
-.cover{aspect-ratio:1/1;position:relative;padding:14px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;
-background:radial-gradient(120% 90% at 100% 0%,hsl(var(--h) 80% 55%/.9),transparent 60%),linear-gradient(160deg,hsl(var(--h) 55% 20%),hsl(calc(var(--h) + 40) 50% 9%))}
-.cover::after{content:"";position:absolute;right:-30%;bottom:-30%;width:90%;aspect-ratio:1;border-radius:50%;background:repeating-radial-gradient(circle,rgba(0,0,0,.35) 0 2px,transparent 2px 6px);opacity:.55}
-.yr{font:700 44px/1 'Space Grotesk';letter-spacing:-.03em;color:rgba(255,255,255,.92);position:relative;z-index:1}
-.rate{position:absolute;top:12px;right:12px;z-index:2;background:rgba(0,0,0,.55);backdrop-filter:blur(6px);border-radius:999px;padding:3px 10px;font:700 13px 'Space Grotesk'}
-.rate.none{color:var(--mut);font-weight:500}
-.tag{position:relative;z-index:1;align-self:flex-start;background:rgba(0,0,0,.45);border-radius:999px;padding:2px 10px;font-size:12px}
-.info{padding:12px 14px 14px}
-.info h4{font:700 16px/1.25 'Space Grotesk';overflow-wrap:anywhere}
-.info p{color:var(--mut);font-size:13.5px;margin-top:2px}
-.fl{display:inline-flex;align-items:center}.fl img{height:17px;width:23px;border-radius:3px;box-shadow:0 0 0 1px rgba(255,255,255,.18);object-fit:cover}
-.info .meta{margin-top:8px;font-size:12px;color:var(--mut);display:flex;justify-content:space-between}
-.more{display:block;margin:26px auto 60px;background:var(--panel2);color:var(--txt);border:1px solid var(--line);border-radius:12px;padding:12px 26px;cursor:pointer;font:inherit}
-.more:hover{border-color:var(--acc)}
-.empty{grid-column:1/-1;text-align:center;color:var(--mut);padding:60px 0}
-footer{color:var(--mut);font-size:12.5px;padding:0 0 40px}
-.cover .art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
-.cover.has-art::after{display:none}
-.cover.has-art .yr{display:none}
-.cover.has-art{justify-content:flex-end}
-.cover.has-art::before{content:"";position:absolute;inset:auto 0 0 0;height:45%;background:linear-gradient(transparent,rgba(0,0,0,.55));z-index:0}
+/* =========================================================================
+   Album ascoltati — stili
+   ========================================================================= */
 
-/* dettaglio album */
-.card{cursor:pointer}.card:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
-dialog#dlg{margin:auto;background:var(--panel);color:var(--txt);border:1px solid var(--line);border-radius:20px;padding:0;width:min(860px,calc(100vw - 24px));max-height:calc(100dvh - 24px);overflow:auto;box-shadow:0 30px 80px rgba(0,0,0,.6)}
-dialog#dlg::backdrop{background:rgba(5,5,9,.72);backdrop-filter:blur(6px)}
-dialog#dlg[open]{animation:dIn .22s ease-out}
-@keyframes dIn{from{opacity:0;transform:translateY(12px) scale(.98)}}
-.d-top{position:sticky;top:0;z-index:5;display:flex;justify-content:flex-end;gap:6px;padding:12px 12px 0;pointer-events:none}
-.d-top button{pointer-events:auto;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:rgba(11,11,16,.75);backdrop-filter:blur(8px);color:var(--txt);font:500 18px/1 Inter;cursor:pointer}
-.d-top button:hover:not(:disabled){border-color:var(--acc)}
-.d-top button:disabled{opacity:.3;cursor:default}
-#dBody{padding:0 28px 28px;margin-top:-24px}
-.d-main{display:grid;grid-template-columns:minmax(0,320px) 1fr;gap:28px;align-items:start}
-.d-cover{border-radius:14px;box-shadow:0 14px 40px rgba(0,0,0,.45)}
-.d-cover .yr{font-size:64px}
-.d-info{padding-top:30px;min-width:0}
-.d-info .tag{background:hsl(var(--h) 70% 62%/.18);color:hsl(var(--h) 80% 78%)}
-.d-info h2{font:700 clamp(26px,4vw,38px)/1.08 'Space Grotesk';letter-spacing:-.02em;margin:12px 0 4px;display:block;overflow-wrap:anywhere}
-.d-artist{background:none;border:0;padding:0;color:var(--acc);font:500 18px Inter;cursor:pointer;text-align:left}
-.d-artist:hover{text-decoration:underline}
-.d-meta{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 18px}
-.d-meta span{background:var(--panel2);border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:13px;color:#c9c8d8;display:inline-flex;align-items:center;gap:7px}
-.d-meta .fl img{height:13px;width:18px;border-radius:2px;object-fit:cover}
-.d-score{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
-.d-score b{font:700 44px/1 'Space Grotesk';color:#ffd54f}
-.d-score b.none{font-size:26px;color:var(--mut)}
-.d-score small{color:var(--mut)}
-.d-cmp{list-style:none;padding:0;margin:16px 0 20px;border-top:1px solid var(--line)}
-.d-cmp li{display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
-.d-cmp li span{flex:1;color:var(--mut)}
-.d-cmp em{font-style:normal;font-size:12.5px;border-radius:6px;padding:1px 7px;min-width:44px;text-align:center}
-.d-cmp em.up{background:rgba(94,234,212,.14);color:var(--acc2)}.d-cmp em.down{background:rgba(229,115,115,.14);color:#ef9a9a}
-.d-links{display:flex;flex-wrap:wrap;gap:8px}
-.d-links a{color:var(--txt);text-decoration:none;border:1px solid var(--line);background:var(--panel2);border-radius:10px;padding:8px 14px;font-size:13.5px}
-.d-links a:hover{border-color:var(--acc)}
-.d-h3{font:700 16px 'Space Grotesk';margin:30px 0 12px}.d-h3 span{color:var(--mut);font-weight:400}
-.d-others{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
-.d-other{display:flex;align-items:center;gap:12px;padding:8px;border:1px solid var(--line);border-radius:12px;background:var(--panel2);color:var(--txt);text-decoration:none;min-width:0}
-.d-other:hover{border-color:var(--acc)}
-.d-other span{min-width:0}.d-other b{display:block;font:600 14px/1.3 'Space Grotesk';white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.d-other small{color:var(--mut);font-size:12.5px}
-.cover.mini{width:52px;flex:none;border-radius:8px;padding:0;justify-content:center;align-items:center}
-.cover.mini .yr{font-size:14px}.cover.mini::after{display:none}.cover.mini.has-art::before{display:none}
-@media(max-width:680px){.d-main{grid-template-columns:1fr;gap:4px}.d-cover{max-width:300px;width:100%;margin:0 auto}.d-info{padding-top:16px}#dBody{padding:0 18px 22px}}
+
+/* ---------- Variabili e base ---------- */
+
+:root {
+  --bg: #0b0b10;        /* sfondo pagina */
+  --panel: #14141c;     /* sfondo card e riquadri */
+  --panel2: #1a1a25;    /* sfondo campi e pulsanti */
+  --line: #262634;      /* bordi */
+  --txt: #ecebf3;       /* testo principale */
+  --mut: #8b8aa0;       /* testo secondario */
+  --acc: #b388ff;       /* accento viola */
+  --acc2: #5eead4;      /* accento verde acqua */
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+body {
+  background: var(--bg);
+  color: var(--txt);
+  font: 15px/1.5 Inter, system-ui, sans-serif;
+  /* due aloni colorati in alto */
+  background-image:
+    radial-gradient(900px 400px at 85% -5%, rgba(179, 136, 255, .14), transparent),
+    radial-gradient(700px 400px at 0% 0%, rgba(94, 234, 212, .07), transparent);
+  background-repeat: no-repeat;
+}
+
+.wrap {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+
+/* ---------- Intestazione e KPI ---------- */
+
+header { padding: 56px 0 28px; }
+
+.eyebrow {
+  color: var(--acc2);
+  font: 500 12px 'Space Grotesk';
+  letter-spacing: .18em;
+  text-transform: uppercase;
+}
+
+h1 {
+  font: 700 clamp(38px, 7vw, 72px)/1 'Space Grotesk';
+  letter-spacing: -.03em;
+  margin: 10px 0 8px;
+}
+
+/* parola "ascoltati" con testo sfumato */
+h1 span {
+  background: linear-gradient(90deg, var(--acc), var(--acc2));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+header p {
+  color: var(--mut);
+  max-width: 560px;
+}
+
+.kpis {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 12px;
+  margin: 28px 0 8px;
+}
+
+.kpi {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 16px 18px;
+}
+
+.kpi b {
+  display: block;
+  font: 700 30px 'Space Grotesk';
+  letter-spacing: -.02em;
+}
+
+/* KPI testuali (genere, titolo): carattere più piccolo */
+.kpi b.sm {
+  font-size: 20px;
+  line-height: 1.3;
+  padding-top: 6px;
+}
+
+.kpi small {
+  color: var(--mut);
+  font-size: 12.5px;
+}
+
+
+/* ---------- Grafici ---------- */
+
+h2 {
+  font: 700 20px 'Space Grotesk';
+  margin: 34px 0 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+h2 em {
+  font: 400 13px Inter;
+  color: var(--mut);
+  font-style: normal;
+}
+
+/* griglia a 12 colonne per disporre i riquadri */
+.charts {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 14px;
+}
+
+.card-c {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 16px 18px 14px;
+  min-width: 0;
+}
+
+.card-c h3 {
+  font: 500 13px 'Space Grotesk';
+  color: var(--mut);
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+/* contatore accanto al titolo (es. "Generi · 18") */
+.card-c h3 span {
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+/* contenitore del canvas: Chart.js si adatta alla sua altezza */
+.card-c .box {
+  position: relative;
+  height: 260px;
+}
+
+/* posizione di ogni riquadro nella griglia */
+.gen {                                  /* generi: colonna alta a sinistra */
+  grid-column: 1 / 5;
+  grid-row: 1 / 3;
+  display: flex;
+  flex-direction: column;
+}
+.gen .box {
+  flex: 1;
+  min-height: 560px;
+  height: auto;
+}
+.yr8 { grid-column: 5 / 13; }           /* anni */
+.dec { grid-column: 5 / 9; }            /* decenni */
+.naz { grid-column: 9 / 13; }           /* nazioni */
+.val { grid-column: 1 / 5; }            /* voti */
+.art { grid-column: 5 / 13; }           /* artisti */
+
+@media (max-width: 900px) {
+  .gen, .yr8, .dec, .naz, .val, .art {
+    grid-column: 1 / -1;
+    grid-row: auto;
+  }
+  .gen .box { min-height: 600px; }
+}
+
+
+/* ---------- Barra dei filtri (resta in alto scorrendo) ---------- */
+
+.bar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: rgba(11, 11, 16, .85);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--line);
+  margin-top: 30px;
+}
+
+.bar .wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 12px 20px;
+}
+
+input,
+select {
+  background: var(--panel2);
+  color: var(--txt);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 9px 12px;
+  font: inherit;
+  outline: none;
+}
+
+input:focus,
+select:focus { border-color: var(--acc); }
+
+input[type=search] { flex: 1 1 220px; }
+select { flex: 0 1 160px; }
+
+.chk {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--mut);
+  font-size: 14px;
+  cursor: pointer;
+  padding: 0 6px;
+}
+.chk input { accent-color: var(--acc); }
+
+button.reset {
+  background: none;
+  color: var(--acc);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 9px 14px;
+  cursor: pointer;
+  font: inherit;
+}
+button.reset:hover { border-color: var(--acc); }
+
+
+/* ---------- Griglia degli album ---------- */
+
+.count {
+  color: var(--mut);
+  margin: 18px 0 12px;
+  font-size: 14px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 14px;
+}
+
+/* --h = tonalità del genere, impostata dal JavaScript su ogni card */
+.card {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+  transition: transform .18s, border-color .18s;
+}
+.card:hover {
+  transform: translateY(-4px);
+  border-color: hsl(var(--h) 70% 60% / .7);
+}
+.card:focus-visible {
+  outline: 2px solid var(--acc);
+  outline-offset: 2px;
+}
+
+.info { padding: 12px 14px 14px; }
+
+.info h4 {
+  font: 700 16px/1.25 'Space Grotesk';
+  overflow-wrap: anywhere;
+}
+
+.info p {
+  color: var(--mut);
+  font-size: 13.5px;
+  margin-top: 2px;
+}
+
+.info .meta {
+  margin-top: 8px;
+  font-size: 12px;
+  color: var(--mut);
+  display: flex;
+  justify-content: space-between;
+}
+
+/* bandiera */
+.fl {
+  display: inline-flex;
+  align-items: center;
+}
+.fl img {
+  height: 17px;
+  width: 23px;
+  border-radius: 3px;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, .18);
+  object-fit: cover;
+}
+
+.more {
+  display: block;
+  margin: 26px auto 60px;
+  background: var(--panel2);
+  color: var(--txt);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 12px 26px;
+  cursor: pointer;
+  font: inherit;
+}
+.more:hover { border-color: var(--acc); }
+
+.empty {
+  grid-column: 1 / -1;
+  text-align: center;
+  color: var(--mut);
+  padding: 60px 0;
+}
+
+footer {
+  color: var(--mut);
+  font-size: 12.5px;
+  padding: 0 0 40px;
+}
+
+
+/* ---------- Copertine ----------
+   Senza immagine: sfumatura nel colore del genere + "vinile" + anno grande.
+   Con immagine (.has-art): la foto copre tutto e l'anno sparisce. */
+
+.cover {
+  aspect-ratio: 1 / 1;
+  position: relative;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+  background:
+    radial-gradient(120% 90% at 100% 0%, hsl(var(--h) 80% 55% / .9), transparent 60%),
+    linear-gradient(160deg, hsl(var(--h) 55% 20%), hsl(calc(var(--h) + 40) 50% 9%));
+}
+
+/* solchi del vinile nell'angolo in basso a destra */
+.cover::after {
+  content: "";
+  position: absolute;
+  right: -30%;
+  bottom: -30%;
+  width: 90%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: repeating-radial-gradient(circle, rgba(0, 0, 0, .35) 0 2px, transparent 2px 6px);
+  opacity: .55;
+}
+
+.yr {
+  font: 700 44px/1 'Space Grotesk';
+  letter-spacing: -.03em;
+  color: rgba(255, 255, 255, .92);
+  position: relative;
+  z-index: 1;
+}
+
+/* badge del voto in alto a destra */
+.rate {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 2;
+  background: rgba(0, 0, 0, .55);
+  backdrop-filter: blur(6px);
+  border-radius: 999px;
+  padding: 3px 10px;
+  font: 700 13px 'Space Grotesk';
+}
+.rate.none {
+  color: var(--mut);
+  font-weight: 500;
+}
+
+/* etichetta del genere */
+.tag {
+  position: relative;
+  z-index: 1;
+  align-self: flex-start;
+  background: rgba(0, 0, 0, .45);
+  border-radius: 999px;
+  padding: 2px 10px;
+  font-size: 12px;
+}
+
+/* copertina vera */
+.cover .art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+.cover.has-art { justify-content: flex-end; }
+.cover.has-art::after,
+.cover.has-art .yr { display: none; }
+
+/* leggera ombra in basso per leggere l'etichetta sopra la foto */
+.cover.has-art::before {
+  content: "";
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 45%;
+  background: linear-gradient(transparent, rgba(0, 0, 0, .55));
+  z-index: 0;
+}
+
+/* miniatura (elenco "Altri album di…") */
+.cover.mini {
+  width: 52px;
+  flex: none;
+  border-radius: 8px;
+  padding: 0;
+  justify-content: center;
+  align-items: center;
+}
+.cover.mini .yr { font-size: 14px; }
+.cover.mini::after,
+.cover.mini.has-art::before { display: none; }
+
+
+/* ---------- Dettaglio album (finestra <dialog>) ---------- */
+
+dialog#dlg {
+  margin: auto;   /* serve perché il reset "* { margin: 0 }" toglie la centratura */
+  background: var(--panel);
+  color: var(--txt);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 0;
+  width: min(860px, calc(100vw - 24px));
+  max-height: calc(100dvh - 24px);
+  overflow: auto;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, .6);
+}
+
+dialog#dlg::backdrop {
+  background: rgba(5, 5, 9, .72);
+  backdrop-filter: blur(6px);
+}
+
+dialog#dlg[open] { animation: dialog-in .22s ease-out; }
+
+@keyframes dialog-in {
+  from { opacity: 0; transform: translateY(12px) scale(.98); }
+}
+
+/* pulsanti ‹ › ✕ in alto a destra, fissi durante lo scroll */
+.d-top {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  display: flex;
+  justify-content: flex-end;
+  gap: 6px;
+  padding: 12px 12px 0;
+  pointer-events: none;   /* lascia cliccabile ciò che c'è sotto, tranne i pulsanti */
+}
+.d-top button {
+  pointer-events: auto;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  background: rgba(11, 11, 16, .75);
+  backdrop-filter: blur(8px);
+  color: var(--txt);
+  font: 500 18px/1 Inter;
+  cursor: pointer;
+}
+.d-top button:hover:not(:disabled) { border-color: var(--acc); }
+.d-top button:disabled {
+  opacity: .3;
+  cursor: default;
+}
+
+#dBody {
+  padding: 0 28px 28px;
+  margin-top: -24px;   /* risale sotto i pulsanti */
+}
+
+/* copertina a sinistra, informazioni a destra */
+.d-main {
+  display: grid;
+  grid-template-columns: minmax(0, 320px) 1fr;
+  gap: 28px;
+  align-items: start;
+}
+
+.d-cover {
+  border-radius: 14px;
+  box-shadow: 0 14px 40px rgba(0, 0, 0, .45);
+}
+.d-cover .yr { font-size: 64px; }
+
+.d-info {
+  padding-top: 30px;
+  min-width: 0;
+}
+
+.d-info .tag {
+  background: hsl(var(--h) 70% 62% / .18);
+  color: hsl(var(--h) 80% 78%);
+}
+
+.d-info h2 {
+  display: block;
+  font: 700 clamp(26px, 4vw, 38px)/1.08 'Space Grotesk';
+  letter-spacing: -.02em;
+  margin: 12px 0 4px;
+  overflow-wrap: anywhere;
+}
+
+.d-artist {
+  background: none;
+  border: 0;
+  padding: 0;
+  color: var(--acc);
+  font: 500 18px Inter;
+  cursor: pointer;
+  text-align: left;
+}
+.d-artist:hover { text-decoration: underline; }
+
+/* pillole anno / decennio / nazione */
+.d-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 14px 0 18px;
+}
+.d-meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  background: var(--panel2);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 4px 12px;
+  font-size: 13px;
+  color: #c9c8d8;
+}
+.d-meta .fl img {
+  height: 13px;
+  width: 18px;
+  border-radius: 2px;
+  object-fit: cover;
+}
+
+/* voto grande */
+.d-score {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.d-score b {
+  font: 700 44px/1 'Space Grotesk';
+  color: #ffd54f;
+}
+.d-score b.none {
+  font-size: 26px;
+  color: var(--mut);
+}
+.d-score small { color: var(--mut); }
+
+/* righe di confronto con le medie */
+.d-cmp {
+  list-style: none;
+  padding: 0;
+  margin: 16px 0 20px;
+  border-top: 1px solid var(--line);
+}
+.d-cmp li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 14px;
+}
+.d-cmp li span {
+  flex: 1;
+  color: var(--mut);
+}
+.d-cmp em {
+  font-style: normal;
+  font-size: 12.5px;
+  border-radius: 6px;
+  padding: 1px 7px;
+  min-width: 44px;
+  text-align: center;
+}
+.d-cmp em.up {          /* sopra la media */
+  background: rgba(94, 234, 212, .14);
+  color: var(--acc2);
+}
+.d-cmp em.down {        /* sotto la media */
+  background: rgba(229, 115, 115, .14);
+  color: #ef9a9a;
+}
+
+/* link Spotify, YouTube Music… */
+.d-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.d-links a {
+  color: var(--txt);
+  text-decoration: none;
+  border: 1px solid var(--line);
+  background: var(--panel2);
+  border-radius: 10px;
+  padding: 8px 14px;
+  font-size: 13.5px;
+}
+.d-links a:hover { border-color: var(--acc); }
+
+/* "Altri album di…" */
+.d-h3 {
+  font: 700 16px 'Space Grotesk';
+  margin: 30px 0 12px;
+}
+.d-h3 span {
+  color: var(--mut);
+  font-weight: 400;
+}
+
+.d-others {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 10px;
+}
+
+.d-other {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  padding: 8px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--panel2);
+  color: var(--txt);
+  text-decoration: none;
+}
+.d-other:hover { border-color: var(--acc); }
+.d-other span { min-width: 0; }
+.d-other b {
+  display: block;
+  font: 600 14px/1.3 'Space Grotesk';
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.d-other small {
+  color: var(--mut);
+  font-size: 12.5px;
+}
+
+/* su schermi stretti la copertina va sopra le informazioni */
+@media (max-width: 680px) {
+  .d-main {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+  .d-cover {
+    max-width: 300px;
+    width: 100%;
+    margin: 0 auto;
+  }
+  .d-info { padding-top: 16px; }
+  #dBody { padding: 0 18px 22px; }
+}

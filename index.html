@@ -4,46 +4,60 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Album Ascoltati</title>
+
+<!-- Font: Space Grotesk (titoli) e Inter (testo) -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<!-- Chart.js, in locale -->
 <script src="chart.umd.js"></script>
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<div class="wrap">
-<header>
-  <div class="eyebrow">Diario d'ascolto</div>
-  <h1>Album <span>ascoltati</span></h1>
-  <p>Tutti gli album passati nelle cuffie, dal 1965 a oggi. Filtra, cerca e guarda come cambiano i grafici.</p>
-  <div class="kpis" id="kpis"></div>
-</header>
 
-<h2>Statistiche <em id="scope">sull'intera collezione</em></h2>
-<section class="charts">
-  <div class="card-c gen"><h3>Generi <span id="genN" style="text-transform:none;letter-spacing:0"></span></h3><div class="box"><canvas id="cGen"></canvas></div></div>
-  <div class="card-c yr8"><h3>Album per anno di uscita</h3><div class="box"><canvas id="cYear"></canvas></div></div>
-  <div class="card-c dec"><h3>Decenni</h3><div class="box"><canvas id="cDec"></canvas></div></div>
-  <div class="card-c naz"><h3>Nazioni</h3><div class="box"><canvas id="cNaz"></canvas></div></div>
-  <div class="card-c val"><h3>Distribuzione voti</h3><div class="box"><canvas id="cVal"></canvas></div></div>
-  <div class="card-c art"><h3>Artisti più ascoltati</h3><div class="box"><canvas id="cArt"></canvas></div></div>
-</section>
+<div class="wrap">
+  <!-- Intestazione con i numeri principali (riempiti da app.js) -->
+  <header>
+    <div class="eyebrow">Diario d'ascolto</div>
+    <h1>Album <span>ascoltati</span></h1>
+    <p>Tutti gli album passati nelle cuffie, dal 1965 a oggi. Filtra, cerca e guarda come cambiano i grafici.</p>
+    <div class="kpis" id="kpis"></div>
+  </header>
+
+  <!-- Grafici: si ricalcolano sugli album filtrati -->
+  <h2>Statistiche <em id="scope">sull'intera collezione</em></h2>
+  <section class="charts">
+    <div class="card-c gen"><h3>Generi <span id="genN"></span></h3><div class="box"><canvas id="cGen"></canvas></div></div>
+    <div class="card-c yr8"><h3>Album per anno di uscita</h3><div class="box"><canvas id="cYear"></canvas></div></div>
+    <div class="card-c dec"><h3>Decenni</h3><div class="box"><canvas id="cDec"></canvas></div></div>
+    <div class="card-c naz"><h3>Nazioni</h3><div class="box"><canvas id="cNaz"></canvas></div></div>
+    <div class="card-c val"><h3>Distribuzione voti</h3><div class="box"><canvas id="cVal"></canvas></div></div>
+    <div class="card-c art"><h3>Artisti più ascoltati</h3><div class="box"><canvas id="cArt"></canvas></div></div>
+  </section>
 </div>
 
-<div class="bar"><div class="wrap">
-  <input type="search" id="q" placeholder="Cerca album o artista…">
-  <select id="fg"><option value="">Tutti i generi</option></select>
-  <select id="fn"><option value="">Tutte le nazioni</option></select>
-  <select id="fd"><option value="">Tutti i decenni</option></select>
-  <select id="so">
-    <option value="yd">Più recenti</option><option value="ya">Più vecchi</option>
-    <option value="vd">Voto più alto</option><option value="va">Voto più basso</option>
-    <option value="ta">Titolo A→Z</option><option value="aa">Artista A→Z</option>
-    <option value="o">Ordine di ascolto</option>
-  </select>
-  <label class="chk"><input type="checkbox" id="fv"> Solo con voto</label>
-  <button class="reset" id="rs">Azzera</button>
-</div></div>
+<!-- Barra dei filtri (resta in alto durante lo scroll) -->
+<div class="bar">
+  <div class="wrap">
+    <input type="search" id="q" placeholder="Cerca album o artista…" aria-label="Cerca album o artista">
+    <select id="fg" aria-label="Genere"><option value="">Tutti i generi</option></select>
+    <select id="fn" aria-label="Nazione"><option value="">Tutte le nazioni</option></select>
+    <select id="fd" aria-label="Decennio"><option value="">Tutti i decenni</option></select>
+    <select id="so" aria-label="Ordinamento">
+      <option value="yd">Più recenti</option>
+      <option value="ya">Più vecchi</option>
+      <option value="vd">Voto più alto</option>
+      <option value="va">Voto più basso</option>
+      <option value="ta">Titolo A→Z</option>
+      <option value="aa">Artista A→Z</option>
+      <option value="o">Ordine di ascolto</option>
+    </select>
+    <label class="chk"><input type="checkbox" id="fv"> Solo con voto</label>
+    <button class="reset" id="rs">Azzera</button>
+  </div>
+</div>
 
+<!-- Griglia degli album -->
 <div class="wrap">
   <div class="count" id="count"></div>
   <div class="grid" id="grid"></div>
@@ -51,15 +65,17 @@
   <footer>Dati dal foglio Excel «Album Ascoltati». I grafici si ricalcolano sui filtri attivi.</footer>
 </div>
 
+<!-- Dettaglio album: si apre con un link #album-<chiave> -->
 <dialog id="dlg" aria-labelledby="dTitle">
   <div class="d-top">
-    <button class="d-nav" id="dPrev" aria-label="Album precedente">‹</button>
-    <button class="d-nav" id="dNext" aria-label="Album successivo">›</button>
-    <button class="d-close" id="dClose" aria-label="Chiudi">✕</button>
+    <button id="dPrev" aria-label="Album precedente">‹</button>
+    <button id="dNext" aria-label="Album successivo">›</button>
+    <button id="dClose" aria-label="Chiudi">✕</button>
   </div>
   <div id="dBody"></div>
 </dialog>
 
+<!-- Dati (albums.js, covers.js) e poi la logica (app.js): l'ordine conta -->
 <script src="albums.js"></script>
 <script src="covers.js"></script>
 <script src="app.js"></script>
