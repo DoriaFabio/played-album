@@ -1,4 +1,5 @@
-// Scarica le copertine degli album da iTunes Search API.
+// Scarica le copertine degli album da iTunes Search API e, per gli album che
+// iTunes non trova o abbina male, da Deezer (API pubblica, senza chiavi).
 // Uso: node tools/fetch-covers.mjs        (riprende da dove si era fermato)
 //      node tools/fetch-covers.mjs --retry (riprova anche gli album non trovati)
 //
@@ -11,6 +12,8 @@
 // Correzioni manuali in tools/covers-overrides.json:
 //   { "Artista|Titolo": "https://url-immagine.jpg" }   usa quell'immagine
 //   { "Artista|Titolo": 123456789 }                    usa quel collectionId iTunes
+//   { "Artista|Titolo": "deezer:123456" }              usa quell'album Deezer
+//                                                      (l'ID è nell'URL deezer.com/album/<id>)
 //   { "Artista|Titolo": null }                         nessuna copertina
 import fs from 'node:fs';
 import path from 'node:path';
@@ -23,7 +26,9 @@ const CACHE = path.join(ROOT, 'tools', 'covers-cache.json');
 const OVERRIDES = path.join(ROOT, 'tools', 'covers-overrides.json');
 const REPORT = path.join(ROOT, 'tools', 'covers-report.txt');
 const SIZE = 500;
-const DELAY = 3200; // iTunes limita a ~20 richieste al minuto
+const DELAY = 3200;        // iTunes limita a ~20 richieste al minuto
+const DEEZER_DELAY = 250;  // Deezer limita a 50 richieste ogni 5 secondi
+const GOOD = 0.85;         // sotto questo punteggio l'abbinamento è "da verificare"
 const RETRY = process.argv.includes('--retry');
 
 const ctx = {};
@@ -74,22 +79,28 @@ async function itunes(params) {
   throw new Error('troppi tentativi');
 }
 
-function best(d, results) {
+// Converte i risultati delle due API nello stesso formato
+const fromItunes = r => ({ source: 'itunes', id: r.collectionId, artist: r.artistName, title: r.collectionName,
+  year: r.releaseDate ? +r.releaseDate.slice(0, 4) : null, art: r.artworkUrl100 });
+const fromDeezer = r => ({ source: 'deezer', id: r.id, artist: r.artist?.name || '', title: r.title,
+  year: r.release_date ? +r.release_date.slice(0, 4) : null, art: r.cover_xl });
+
+// Sceglie il candidato più simile all'album cercato (null se nessuno)
+function best(d, candidates) {
   let top = null;
-  for (const r of results) {
-    if (!r.artworkUrl100) continue;
-    const a = artistScore(d.a, r.artistName), t = titleScore(d.t.replace(/\.+$/, ''), r.collectionName);
+  for (const c of candidates) {
+    if (!c.art) continue;
+    const a = artistScore(d.a, c.artist), t = titleScore(d.t.replace(/\.+$/, ''), c.title);
     let s = a * 0.45 + t * 0.55;
-    const y = r.releaseDate ? +r.releaseDate.slice(0, 4) : null;
-    if (y === d.y) s += 0.05;
-    if (/live|karaoke|tribute|instrumental/i.test(r.collectionName) && !/live|karaoke|tribute|instrumental/i.test(d.t)) s -= 0.1;
+    if (c.year === d.y) s += 0.05;
+    if (/live|karaoke|tribute|instrumental/i.test(c.title) && !/live|karaoke|tribute|instrumental/i.test(d.t)) s -= 0.1;
     if (a < 0.5) s -= 0.3;
-    if (!top || s > top.score) top = { score: +s.toFixed(3), id: r.collectionId, artist: r.artistName, title: r.collectionName, year: y, art: r.artworkUrl100 };
+    if (!top || s > top.score) top = { ...c, score: +s.toFixed(3) };
   }
   return top;
 }
 
-async function search(d) {
+async function searchItunes(d) {
   const t = d.t.replace(/\.+$/, '');
   const tries = [
     { term: `${d.a} ${t}`, country: 'it' },
@@ -99,11 +110,44 @@ async function search(d) {
   ];
   let top = null;
   for (const p of tries) {
-    const b = best(d, await itunes(p));
+    const b = best(d, (await itunes(p)).map(fromItunes));
     if (b && (!top || b.score > top.score)) top = b;
     if (top && top.score >= 0.8) break;
   }
   return top;
+}
+
+let lastDeezer = 0;
+async function deezer(pathAndQuery) {
+  for (let i = 0; i < 4; i++) {
+    const wait = lastDeezer + DEEZER_DELAY - Date.now(); if (wait > 0) await sleep(wait);
+    lastDeezer = Date.now();
+    const r = await fetch('https://api.deezer.com/' + pathAndQuery);
+    if (!r.ok) throw new Error(`Deezer HTTP ${r.status}`);
+    const j = await r.json();
+    if (j.error?.code === 4) { console.log('  limite Deezer, attendo 5s…'); await sleep(5000); continue; }
+    if (j.error) throw new Error(`Deezer: ${j.error.message}`);
+    return j;
+  }
+  throw new Error('Deezer: troppi tentativi');
+}
+
+async function searchDeezer(d) {
+  const t = d.t.replace(/\.+$/, '');
+  const q = s => 'search/album?limit=25&q=' + encodeURIComponent(s);
+  const tries = [q(`artist:"${d.a}" album:"${t}"`), q(`${d.a} ${t}`), q(t)];
+  let top = null;
+  for (const p of tries) {
+    const b = best(d, ((await deezer(p)).data || []).map(fromDeezer));
+    if (b && (!top || b.score > top.score)) top = b;
+    if (top && top.score >= GOOD) break;
+  }
+  return top;
+}
+
+async function lookupDeezer(id) {
+  const x = await deezer(`album/${id}`);
+  return { ...fromDeezer(x), score: 1, manual: true };
 }
 
 async function lookup(id) {
@@ -111,7 +155,13 @@ async function lookup(id) {
   last = Date.now();
   const r = await fetch(`https://itunes.apple.com/lookup?id=${id}`);
   const j = await r.json(); const x = j.results?.[0];
-  return x ? { score: 1, id: x.collectionId, artist: x.artistName, title: x.collectionName, art: x.artworkUrl100, manual: true } : null;
+  return x ? { ...fromItunes(x), score: 1, manual: true } : null;
+}
+
+function downloadUrl(m) {
+  if (m.direct) return m.art;
+  if (m.source === 'deezer') return m.art.replace(/\/\d+x\d+-/, `/${SIZE}x${SIZE}-`);
+  return m.art.replace(/\/\d+x\d+bb\.jpg$/, `/${SIZE}x${SIZE}bb.jpg`);   // iTunes
 }
 
 async function download(url, file) {
@@ -137,28 +187,46 @@ for (const d of DATA) {
     let m;
     if (k in overrides) {
       const o = overrides[k];
-      if (o === null) { report.push(`ESCLUSO     ${k}`); continue; }
-      m = typeof o === 'number' ? await lookup(o) : { score: 1, art: o, manual: true, direct: true };
+      if (o === null) {
+        if (fs.existsSync(abs)) fs.unlinkSync(abs);
+        report.push(`ESCLUSO     ${k}`);
+        continue;
+      }
+      m = typeof o === 'number' ? await lookup(o)
+        : /^deezer:\d+$/.test(o) ? await lookupDeezer(o.slice(7))
+        : { score: 1, art: o, manual: true, direct: true };
       if (cache[k]?.art !== m?.art && fs.existsSync(abs)) fs.unlinkSync(abs);
       cache[k] = m;
-    } else if (k in cache && !(RETRY && (!cache[k] || cache[k].score < MIN))) {
-      m = cache[k];
     } else {
-      process.stdout.write(`[${i}/${DATA.length}] ${k} … `);
-      m = await search(d);
+      m = cache[k];
+      const weak = x => !x?.art || x.score < GOOD;
+      if (!(k in cache) || (RETRY && weak(m) && !m?.deezerTried)) {
+        process.stdout.write(`[${i}/${DATA.length}] iTunes  ${k} … `);
+        m = await searchItunes(d);
+        console.log(m ? `${m.score} → ${m.artist} – ${m.title}` : 'nessun risultato');
+      }
+      // Seconda fonte: Deezer, una volta sola per album
+      if (weak(m) && !m?.deezerTried) {
+        process.stdout.write(`[${i}/${DATA.length}] Deezer  ${k} … `);
+        const z = await searchDeezer(d);
+        console.log(z ? `${z.score} → ${z.artist} – ${z.title}` : 'nessun risultato');
+        if (z && z.score > (m?.art ? m.score + 0.05 : -Infinity)) {
+          if (fs.existsSync(abs)) fs.unlinkSync(abs);   // sostituisce la copertina di iTunes
+          m = z;
+        }
+        m = { ...(m || { score: 0 }), deezerTried: true };
+      }
       cache[k] = m;
       fs.writeFileSync(CACHE, JSON.stringify(cache, null, 1));
-      console.log(m ? `${m.score} → ${m.artist} – ${m.title}` : 'nessun risultato');
     }
 
-    if (!m || m.score < MIN) {
-      report.push(`NON TROVATO ${k}${m ? `   (migliore: ${m.artist} – ${m.title}, ${m.score})` : ''}`);
+    if (!m?.art || m.score < MIN) {
+      report.push(`NON TROVATO ${k}${m?.art ? `   (migliore: ${m.artist} – ${m.title}, ${m.score})` : ''}`);
       continue;
     }
-    if (!m.manual && m.score < 0.85) report.push(`DA VERIFICARE ${k}   → ${m.artist} – ${m.title} (${m.score}) [${rel}]`);
+    if (!m.manual && m.score < GOOD) report.push(`DA VERIFICARE ${k}   → ${m.artist} – ${m.title} (${m.score}, ${m.source || 'itunes'}) [${rel}]`);
     if (!fs.existsSync(abs)) {
-      const url = m.direct ? m.art : m.art.replace(/\/\d+x\d+bb\.jpg$/, `/${SIZE}x${SIZE}bb.jpg`);
-      await download(url, abs);
+      await download(downloadUrl(m), abs);
     }
     covers[k] = rel;
   } catch (e) {
