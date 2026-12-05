@@ -46,20 +46,29 @@ const norm = s => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '')
   .replace(/&/g, ' and ').replace(/\([^)]*\)|\[[^\]]*\]/g, ' ')
   .replace(/[^a-z0-9]+/g, ' ').replace(/\b(the|and|e)\b/g, ' ').replace(/\s+/g, ' ').trim();
 const slug = s => norm(s).replace(/ /g, '-').slice(0, 80) || 'x';
-const words = s => new Set(norm(s).split(' ').filter(Boolean));
+// Versione per i confronti: se norm() svuota il testo (titoli tutti tra
+// parentesi come "(((Ultrasound)))", o fatti di simboli come "+" e "="),
+// ripiega su una normalizzazione più leggera, e infine sul testo così com'è.
+// Testi in alfabeti non latini (cirillico, giapponese…) restano vuoti per
+// chi scrive in latino, così non vengono abbinati per sbaglio.
+const loose = s => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+const cmp = s => norm(s) || loose(s) || (/^[\x20-\x7e]+$/.test(s.trim()) ? s.trim() : '');
+const words = s => new Set(cmp(s).split(' ').filter(Boolean));
 const overlap = (a, b) => { const A = words(a), B = words(b); if (!A.size || !B.size) return 0;
   let n = 0; A.forEach(w => B.has(w) && n++); return n / Math.min(A.size, B.size); };
 
 function titleScore(want, got) {
   const truncated = /\.\.$|\.$/.test(want.trim());
-  const w = norm(want), g = norm(got);
+  const w = cmp(want), g = cmp(got);
+  if (!w || !g) return 0;   // es. titolo in cirillico o giapponese: resta vuoto
   if (w === g) return 1;
   if (truncated && g.startsWith(w)) return 0.95;
   if (g.startsWith(w) || w.startsWith(g)) return 0.85;
   return overlap(want, got) * 0.8;
 }
 function artistScore(want, got) {
-  const w = norm(want), g = norm(got);
+  const w = cmp(want), g = cmp(got);
+  if (!w || !g) return 0;
   if (w === g) return 1;
   if (g.includes(w) || w.includes(g)) return 0.85;
   return overlap(want, got) * 0.8;
@@ -155,12 +164,17 @@ async function lookupDeezer(id) {
   return { ...fromDeezer(x), score: 1, manual: true };
 }
 
+// Cerca un album iTunes per ID: prima nel catalogo italiano, poi in quello USA
+// (alcuni album esistono solo in uno dei due)
 async function lookup(id) {
-  const wait = last + DELAY - Date.now(); if (wait > 0) await sleep(wait);
-  last = Date.now();
-  const r = await fetch(`https://itunes.apple.com/lookup?id=${id}`);
-  const j = await r.json(); const x = j.results?.[0];
-  return x ? { ...fromItunes(x), score: 1, manual: true } : null;
+  for (const country of ['it', 'us']) {
+    const wait = last + DELAY - Date.now(); if (wait > 0) await sleep(wait);
+    last = Date.now();
+    const r = await fetch(`https://itunes.apple.com/lookup?id=${id}&country=${country}`);
+    const x = (await r.json()).results?.[0];
+    if (x) return { ...fromItunes(x), score: 1, manual: true };
+  }
+  throw new Error(`album iTunes ${id} non trovato`);
 }
 
 function downloadUrl(m) {
