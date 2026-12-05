@@ -83,7 +83,11 @@ async function itunes(params) {
 const fromItunes = r => ({ source: 'itunes', id: r.collectionId, artist: r.artistName, title: r.collectionName,
   year: r.releaseDate ? +r.releaseDate.slice(0, 4) : null, art: r.artworkUrl100 });
 const fromDeezer = r => ({ source: 'deezer', id: r.id, artist: r.artist?.name || '', title: r.title,
-  year: r.release_date ? +r.release_date.slice(0, 4) : null, art: r.cover_xl });
+  year: r.release_date ? +r.release_date.slice(0, 4) : null, art: r.cover_xl, type: r.record_type });
+
+// Singoli, EP, remix e riedizioni: quasi mai sono l'album cercato
+const NOT_ALBUM = /(\s-\s|\()(single|ep)\)?$|\bremix(es)?\b|\banniversary\b/i;
+const notAlbum = c => c.type === 'single' || c.type === 'ep' || NOT_ALBUM.test(c.title);
 
 // Sceglie il candidato più simile all'album cercato (null se nessuno)
 function best(d, candidates) {
@@ -95,6 +99,7 @@ function best(d, candidates) {
     if (c.year === d.y) s += 0.05;
     if (/live|karaoke|tribute|instrumental/i.test(c.title) && !/live|karaoke|tribute|instrumental/i.test(d.t)) s -= 0.1;
     if (a < 0.5) s -= 0.3;
+    if (notAlbum(c) && !NOT_ALBUM.test(d.t)) s -= 0.15;
     if (!top || s > top.score) top = { ...c, score: +s.toFixed(3) };
   }
   return top;
